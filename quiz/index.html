@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How Well Do You Know Me? A Quiz for Couples</title>
+<meta name="description" content="Answer seven quick questions about yourself and send the link. Your partner guesses what you said, and you both see how well they know you. Free, no sign-up.">
+<meta name="claude:search" content="Couples quiz for I Want to Know You. One person answers seven questions about themselves, sends a link, the partner guesses, and both see the score and what to ask next.">
+<link rel="canonical" href="https://iwanttoknowyou.com/quiz/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="I Want to Know You"><meta property="og:url" content="https://iwanttoknowyou.com/quiz/">
+<meta property="og:title" content="How well do you know me?"><meta property="og:description" content="Seven questions. Guess what I said.">
+<meta property="og:image" content="https://iwanttoknowyou.com/quiz/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f9ab97"><script src="/stats.js" defer></script><link rel="icon" href="../icon.png"><link rel="apple-touch-icon" href="../icon.png">
+<link rel="preload" href="../fonts/serif.woff" as="font" type="font/woff" crossorigin><link rel="preload" as="image" href="hug.webp">
+<style>
+@view-transition{navigation:auto}
+@font-face{font-family:"DM Serif Display";src:url(../fonts/serif.woff) format("woff");font-display:swap}
+@font-face{font-family:"DM Serif Display";font-style:italic;src:url(../fonts/serif-i.woff) format("woff");font-display:swap}
+@font-face{font-family:Figtree;font-weight:300 900;src:url(../fonts/figtree.woff) format("woff");font-display:swap}
+:root{color-scheme:light;--ink:#3a1f2b;--plum:#5b2338;--gold:#f2b35e;--cream:#faf1ea;--serif:"DM Serif Display",Georgia,serif}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--cream);color:var(--ink);font:18px/1.5 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul{margin:0;padding:0}h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.06;text-wrap:balance}
+button,input{font:inherit;color:inherit}button{cursor:pointer}a{color:var(--plum);text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--plum);outline-offset:3px}
+#app{min-height:100svh;background:linear-gradient(#f9ab97,#f8b5a3);display:flex;flex-direction:column}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;width:min(1040px,100% - 40px);margin:0 auto;min-height:64px}
+.br{display:flex;align-items:center;gap:8px;font-family:var(--serif);font-size:20px;text-decoration:none;color:var(--plum)}.br img{width:32px;height:32px;border-radius:8px}
+.bar>a:last-child{padding:12px 0;font-weight:600;font-size:16px}
+#st{flex:1;width:min(520px,100% - 40px);margin:0 auto;padding:6px 0 48px;display:flex;flex-direction:column;gap:18px}#st:focus{outline:0}
+.b{display:flex;align-items:center;justify-content:center;width:100%;min-height:58px;padding:10px 24px;border:0;border-radius:29px;background:var(--plum);color:#fff;font-weight:700;text-decoration:none;transition:transform .12s}.b:active,.op:active{transform:scale(.98)}
+.b.g{background:none;color:var(--plum);box-shadow:inset 0 0 0 2px var(--plum)}
+.hug{display:block;width:min(100%,44svh);height:auto;margin:auto auto -14px;mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent),linear-gradient(transparent,#000 9%,#000 91%,transparent);mask-composite:intersect;-webkit-mask-composite:source-in;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent),linear-gradient(transparent,#000 9%,#000 91%,transparent)}
+.big{font-size:clamp(44px,12vw,68px);color:var(--plum);text-align:center}.mid{text-align:center;font-size:19px;color:#4a2030}
+.mid[role]:empty{margin-top:-18px}.fine{font-size:15px;color:#4a2030;text-align:center}
+label{font-weight:600}.f{display:block;width:100%;min-height:58px;margin-top:8px;padding:0 20px;border:2px solid rgba(91,35,56,.5);border-radius:18px;background:var(--cream);font-size:19px;font-weight:400}.f::placeholder{color:#8a6572}
+.dots{display:flex;gap:6px}.dots i{flex:1;height:7px;border-radius:4px;background:rgba(91,35,56,.2)}.dots .d{background:var(--plum)}.dots .y{background:var(--plum)}.dots .n{background:#fff3e6}
+.q{background:var(--cream);border-radius:30px;padding:28px 22px 22px;display:grid;gap:22px;box-shadow:0 24px 44px -26px rgba(91,35,56,.7)}.q h2{font-size:clamp(31px,8.2vw,40px);color:var(--plum)}
+.ops{display:grid;gap:10px}.op{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:60px;padding:12px 20px;border:2px solid #dcc0b4;border-radius:20px;background:#fff;text-align:left;font-weight:600;transition:transform .12s,background .2s,border-color .2s}
+@media(hover:hover){.op:not([disabled]):hover{border-color:var(--plum)}}
+.op[disabled]{cursor:default;color:var(--ink)}.op.r{background:var(--gold);border-color:var(--gold)}.op.w{border-color:var(--plum);background:#f6dcd6}.op small{font-weight:700;font-size:15px;flex:none}
+.say{font-size:18px;min-height:1.5em}
+.lk{align-self:center;background:none;border:0;min-height:44px;padding:8px 12px;text-decoration:underline;text-underline-offset:4px;font-weight:600;color:var(--plum)}
+.pic{display:block;width:100%;height:auto;border-radius:30px}
+.miss{list-style:none;display:grid;gap:12px}.miss li{background:var(--cream);border-radius:22px;padding:20px;display:grid;gap:6px}.miss h3{font-size:23px;color:var(--plum)}.miss p{font-size:17px}.miss .a{border-top:1.5px solid #dcc0b4;margin-top:8px;padding-top:12px}
+.mail{background:var(--plum);color:var(--cream);border-radius:28px;padding:24px;display:grid;gap:14px}.mail h3{font-size:27px}.mail p{color:#efdcd5}.mail .f{margin:0;border-color:transparent;color:var(--ink)}.mail .b{background:var(--gold);color:#2a1820}.mail :focus-visible{outline-color:var(--gold)}.mail .m:empty{display:none}
+.more{width:min(680px,100% - 40px);margin:0 auto;padding:72px 0 80px;display:grid;gap:18px}.more h2{font-size:36px;color:var(--plum);margin-top:22px}
+footer{background:#1c1218;color:#c4b1a8;font-size:15px;padding:26px 20px 36px;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 24px}footer a{color:inherit;padding:10px 0}
+@media (prefers-reduced-motion:no-preference){.pop{animation:pop .45s cubic-bezier(.2,1.3,.4,1)}#st .hug{animation:br 3.6s ease-in-out infinite;transform-origin:50% 100%}@keyframes br{50%{transform:scale(1.012,.985)}}.op.r{animation:yes .5s cubic-bezier(.2,1.6,.4,1)}@keyframes yes{40%{transform:scale(1.035)}}@keyframes pop{from{transform:scale(.94) translateY(12px)}}}
+</style></head><body>
+<div id="app"><div class="bar"><a class="br" href="../"><img src="../icon.png" alt="" width="32" height="32"><span>I want to know <i>you</i></span></a><a href="../#join">Early access</a></div>
+<main id="st" tabindex="-1"><img class="hug" src="hug.webp" width="900" height="900" alt="A fluffy yellow duckling and a smaller white one, hugging"><h1 class="big">How well do you know me?</h1><p class="mid">Answer seven quick questions about yourself. Send the link. They guess what you said.</p><noscript><p class="mid">This quiz needs JavaScript turned on.</p></noscript></main></div>
+<section class="more"><h2 style="margin:0">How it works</h2><p>You answer seven questions about yourself, such as what helps after a bad day or what's hardest for you to say. You get a link to send to the one you love. They guess your answers one at a time, and see right away where they were right and where they weren't.</p><p>Each miss comes with a question to ask you in person. That's the good part.</p>
+<h2>Is it free?</h2><p>Yes, and there's no sign-up.</p><h2>Who can see my answers?</h2><p>We can't. Your name and answers are packed into the link itself and aren't saved by us. We only count how many quizzes get made and finished. Anyone who has the link can open it, so send it only to the person you mean.</p>
+<h2>Want to keep going?</h2><p>Try our <a href="../questions/">free lists of questions for couples</a>, or <a href="../#play">draw a card from the app</a>.</p></section>
+<footer><span>For couples 18 and over.</span><a href="../">Home</a><a href="../questions/">Questions</a><a href="../blog/">Blog</a><a href="../privacy/">Privacy Policy</a><a href="../terms/">Terms of Use</a></footer>
+<script>
+{
+const URL0='https://iwanttoknowyou.com/quiz/',FORM='https://script.google.com/macros/s/AKfycbwdXziiINj4u97c3xHyhPHgam4NPsiulzuqCB_Bh2kTY--6PT2zOxuL7HcyeK6ATrHQ/exec',N=7;
+// [asked of you, asked about {n}, four answers, what to ask after a miss]. Links store positions: add new ones at the end and never reorder.
+const Q=[
+["After a bad day, what helps you most?","After a bad day, what helps {n} most?",["A long hug","Space and quiet","Talking it all out","Food, then a show"],"What does a bad day feel like from the inside?"],
+["What makes you feel most loved?","What makes {n} feel most loved?",["Hearing it said","Undivided attention","Small things, done without asking","Being held"],"When did you last feel really loved by me?"],
+["What's your first move in an argument?","What's {n}'s first move in an argument?",["Fixing it right now","Going quiet","Saying sorry first","Making a joke"],"What do you need from me when we disagree?"],
+["It's a free Saturday. What do you secretly want?","It's a free Saturday. What does {n} secretly want?",["Absolutely nothing","An adventure, no plan","Friends and a full table","To finish a project"],"When did you last have a day like that?"],
+["What do you worry about most?","What does {n} worry about most?",["Money","Letting people down","Time going too fast","Something happening to family"],"What's been on your mind at 3 a.m. lately?"],
+["People and pets are safe. What do you save from the fire?","People and pets are safe. What does {n} save from the fire?",["The photos","The phone, honestly","One thing with a story","Nothing. Just get out"],"What do you own that you could never replace?"],
+["What do you want more of this year?","What does {n} want more of this year?",["Sleep","Fun","Money","Us"],"What would have to change for you to get it?"],
+["What makes an apology land for you?","What makes an apology land for {n}?",["A simple sorry","Naming what went wrong","Doing something kind","A little time first"],"Which apology do you still remember?"],
+["You find $1,000. Where does it go?","{n} finds $1,000. Where does it go?",["Into savings","On a trip","On someone else","On that one thing"],"What do you want that feels silly to buy?"],
+["Which compliment means the most to you?","Which compliment means the most to {n}?",["You're so funny","You're so smart","You look amazing","I feel safe with you"],"What's something good about you I don't say enough?"],
+["How do you really feel about surprises?","How does {n} really feel about surprises?",["Love them","Small ones only","Please tell me first","I've already guessed"],"What's the best surprise anyone ever gave you?"],
+["Where do you do your best thinking?","Where does {n} do the best thinking?",["In the shower","On a drive","In bed at night","Out loud, to someone"],"What have you been thinking about there lately?"],
+["Which kid were you at school?","Which kid was {n} at school?",["The quiet one","The class clown","The good student","The one in trouble"],"What would that kid think of your life now?"],
+["What's hardest for you to say?","What's hardest for {n} to say?",["I'm sorry","I need help","I'm hurt","No"],"What made that one hard to say?"]];
+const st=document.getElementById('st'),app=document.getElementById('app');
+const el=(t,p={},...k)=>{const e=document.createElement(t);for(const a in p)a in e?e[a]=p[a]:e.setAttribute(a,p[a]);e.append(...k.filter(Boolean));return e};
+const P=(c,t)=>el('p',{className:c,textContent:t}),B=(t,f,g)=>el('button',{className:'b'+(g?' g':''),textContent:t,onclick:f}),L=(t,f)=>el('button',{className:'lk',textContent:t,onclick:f});
+const CALM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const pic=(f,h,alt)=>!CALM&&/car|warm|lost/.test(f)?(()=>{const v=el('video',{className:'pic pop',poster:f+'.webp',muted:true,loop:true,autoplay:true,playsInline:true,width:720,height:566,role:'img','aria-label':alt});v.setAttribute('muted','');v.setAttribute('playsinline','');v.src=f+'.mp4';v.play?.().catch(()=>{});return v})():el('img',{className:f==='hug'?'hug':'pic pop',src:f+'.webp',width:/car|warm|lost/.test(f)?720:900,height:/car|warm|lost/.test(f)?566:h,alt});
+let first=true;const put=(...k)=>{st.replaceChildren(...k.filter(Boolean));if(first){first=false;return}scrollTo(0,0);st.focus({preventScroll:true})};
+const about=(q,n)=>Q[q][1].replace('{n}',n),clean=s=>s.replace(/[^\p{L}\p{M}' .-]/gu,'').trim().slice(0,16);
+// The link holds everything: version, name, question+answer pairs, and the guesses once there are some.
+const pack=(n,a,g)=>{let s='';for(const b of new TextEncoder().encode(['1',n,a.map(([q,x])=>q.toString(36)+x).join(''),(g||[]).join('')].join('|')))s+=String.fromCharCode(b);return btoa(s).replaceAll('+','-').replaceAll('/','_').replace(/=+$/,'')};
+const open=h=>{try{const [v,n,p,g]=new TextDecoder('utf-8',{fatal:true}).decode(Uint8Array.from(atob(h.replaceAll('-','+').replaceAll('_','/')),c=>c.charCodeAt(0))).split('|');
+ const a=p.match(/../g).map(x=>[parseInt(x[0],36),+x[1]]);if(v!=='1'||!clean(n)||a.length!==N||a.some(([q,x])=>!Q[q]||!(x>=0&&x<4)))return null;
+ return{n:clean(n),a,g:/^[0-3]{7}$/.test(g)?[...g].map(Number):null}}catch(e){return null}};
+async function share(text,url,btn,note){let r='failed';
+ if(navigator.share&&matchMedia('(pointer:coarse)').matches)try{await navigator.share({text,url});r='shared'}catch(e){if(e.name==='AbortError')return}
+ if(r!=='shared')try{await navigator.clipboard.writeText(text+' '+url);r='copied'}catch(e){}
+ if(r!=='failed')tally(/7 on your quiz/.test(text)?'quiz-score-sent':url===URL0?'quiz-asked-for':'quiz-sent');
+ note.textContent=r==='copied'?'Copied. Paste it in a message to them.':r==='shared'?'Sent. Now you wait.':'Copy this link: '+url;note.style.overflowWrap='anywhere'}
+const dots=(i,m)=>el('div',{className:'dots','aria-hidden':'true'},...Array.from({length:N},(_,j)=>el('i',{className:m?(j<i?(m[j]?'y':'n'):''):j<i?'d':''})));
+
+// ---- Making one ----
+let me='',mine=[],pile=[];const mix=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+function home(){app.style.background='';put(pic('hug',900,'A fluffy yellow duckling and a smaller white one, hugging'),el('h1',{className:'big',textContent:'How well do you know me?'}),P('mid','Answer seven quick questions about yourself. Send the link. They guess what you said.'),B('Make my quiz',()=>begin()),P('fine','Free, and no sign-up.'))}
+function begin(q,x){mine=[];pile=mix(Q.keys());if(q!==undefined){pile=pile.filter(i=>i!==q);mine=[[q,x]]}else{const e=[0,3,8,10,12][Math.random()*5|0];pile=[...pile.filter(i=>i!==e),e]}make()}
+function make(){if(mine.length===N)return name();const q=pile.pop();
+ put(dots(mine.length),el('div',{className:'q pop'},el('h2',{textContent:Q[q][0]}),el('div',{className:'ops'},...Q[q][2].map((t,x)=>el('button',{className:'op',textContent:t,onclick:()=>{mine.push([q,x]);make()}})))),pile.length>=N-mine.length?L('Skip, ask me another',make):null,P('fine','Question '+(mine.length+1)+' of '+N+'. Be honest. They have to guess this.'))}
+function name(){const i=el('input',{className:'f',id:'nm',maxLength:16,autocomplete:'given-name',placeholder:'Ben',value:me}),m=P('fine','');
+ const go=()=>{me=clean(i.value);if(!me){m.textContent='Add a name first, so they know who they are guessing about.';i.focus();return}ready()};i.onkeydown=e=>{if(e.key==='Enter')go()};
+ put(dots(N),el('div',{className:'q pop'},el('h2',{textContent:'What do they call you?'}),el('div',{},el('label',{htmlFor:'nm',textContent:'Your name, or the one only they use'}),i),B('Get my link',go),m));i.focus()}
+function ready(){tally('quiz-made');const c=pack(me,mine),m=el('p',{className:'mid',role:'status'});
+ put(pic('car',742,'The two ducklings in a little pink car'),el('h1',{className:'big',textContent:'Your quiz is ready.'}),P('mid','Send it to the one you love and see what they come back with.'),B('Send it to them',e=>share("How well do you know me? I answered 7 questions. Guess what I said.",URL0+'#'+c,e.target,m)),m,B("See what they'll see",()=>greet(open(c)),1),L('Change my answers',()=>begin()))}
+
+// ---- Guessing ----
+function greet(d){app.style.background='';put(pic('hug',900,'Two ducklings hugging'),el('h1',{className:'big',textContent:'How well do you know '+d.n+'?'}),P('mid',d.n+' answered seven questions. Guess what '+d.n+' said.'),B('Start guessing',()=>guess(d,[])))}
+function guess(d,g){const i=g.length;if(i===N)return score(d,g);const [q,x]=d.a[i],say=el('p',{className:'say',role:'status'}),nx=B(i===N-1?'See my score':'Next',()=>guess(d,g));nx.hidden=true;
+ const bs=Q[q][2].map((t,k)=>el('button',{className:'op',onclick(){g.push(k);bs.forEach((b,j)=>{b.disabled=true;if(j===x){b.classList.add('r');b.append(el('small',{textContent:j===k?'You got it':d.n+' said this'}))}else if(j===k){b.classList.add('w');b.append(el('small',{textContent:'Your guess'}))}});
+  say.textContent=k===x?['You know this one.','You were paying attention.','Easy for you.'][i%3]:'Ask tonight: '+Q[q][3];navigator.vibrate?.(k===x?18:[12,60,12]);nx.hidden=false;nx.focus({preventScroll:true});nx.scrollIntoView({block:'nearest'})}},el('span',{textContent:t})));
+ put(dots(i,g.map((k,j)=>k===d.a[j][1])),el('div',{className:'q pop'},el('h2',{textContent:about(q,d.n)}),el('div',{className:'ops'},...bs),say,nx),P('fine','Question '+(i+1)+' of '+N))}
+// Paper confetti, thrown once for a good score
+function party(){if(CALM)return;const c=el('canvas',{'aria-hidden':'true',style:'position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9'}),W=c.width=innerWidth,H=c.height=innerHeight,x=c.getContext('2d'),K=['#5b2338','#f2b35e','#faf1ea','#a8505a','#8c3553'],b=Array.from({length:110},(_,i)=>({x:i%2?0:W,y:H*.72,u:(i%2?1:-1)*(3+Math.random()*W/70),v:-9-Math.random()*H/62,r:Math.random()*6,s:Math.random()*.3-.15,w:7+Math.random()*8,k:K[i%5],p:Math.random()*6}));document.body.append(c);
+ let t0;const f=t=>{t0??=t;const a=(t-t0)/1000;x.clearRect(0,0,W,H);for(const o of b){o.u*=.985;o.v=o.v*.985+.32;o.x+=o.u+Math.sin(a*3+o.p)*.7;o.y+=o.v;o.r+=o.s;x.save();x.translate(o.x,o.y);x.rotate(o.r);x.scale(1,Math.cos(a*6+o.p));x.globalAlpha=Math.min(1,Math.max(0,3.6-a));x.fillStyle=o.k;x.fillRect(-o.w/2,-o.w/3,o.w,o.w*.66);x.restore()}a<3.6?requestAnimationFrame(f):c.remove()};requestAnimationFrame(f)}
+const right=(d,g)=>g.filter((k,j)=>k===d.a[j][1]).length;
+const face=s=>s>=6?['yay',758,'The two ducklings in party hats']:s>=3?['warm',663,'The two ducklings hugging']:['lost',638,'The two ducklings on a hill, a little lost'];
+function misses(d,g,own){const l=d.a.map(([q,x],j)=>[q,x,g[j]]).filter(([q,x,k])=>x!==k);return l.length?el('ul',{className:'miss'},...l.map(([q,x,k])=>el('li',{},el('h3',{textContent:own?Q[q][0]:about(q,d.n)}),P('',own?'You said: '+Q[q][2][x]+'. They guessed: '+Q[q][2][k]+'.':d.n+' said: '+Q[q][2][x]+'. You guessed: '+Q[q][2][k]+'.'),own?null:el('p',{className:'a'},el('b',{textContent:'Ask '+d.n+': '}),Q[q][3])))):null}
+function score(d,g){tally('quiz-guessed');const s=right(d,g),m=el('p',{className:'mid',role:'status'}),r=N-s;
+ put(pic(...face(s)),el('h1',{className:'big',textContent:s===N?'All 7. Wow.':'You got '+s+' of 7.'}),P('mid',s===N?'You really do know '+d.n+'. There is still always more.':r===1?"One thing you didn't know. Go and ask.":r+" things you didn't know about "+d.n+'. Go and ask.'),
+ B('Now make '+d.n+' guess about me',()=>begin()),B('Send '+d.n+' my score',e=>share(s===N?'I got all 7 on your quiz.':'I got '+s+' of 7 on your quiz.',URL0+'#'+pack(d.n,d.a,g),e.target,m),1),L('Save my score as a picture',()=>story(d,s,m)),m,misses(d,g),mail());if(s>=5)party()}
+function back(d){const s=right(d,d.g);app.style.background='';put(pic(...face(s)),el('h1',{className:'big',textContent:s===N?'They got all 7.':'They got '+s+' of 7.'}),P('mid',s===N?'You are very well known, '+d.n+'.':'Here is what surprised them, '+d.n+'. Talk about it tonight.'),misses(d,d.g,1),(()=>{const m=el('p',{className:'mid',role:'status'});return el('div',{style:'display:grid;gap:12px'},B('Ask them to make one for you',e=>share('Your turn. Make me a quiz about you and I will guess.',URL0,e.target,m)),m)})(),mail())}
+
+// ---- Email, asked for once the fun has happened ----
+function mail(){const i=el('input',{className:'f',type:'email',autocomplete:'email',placeholder:'you@example.com','aria-label':'Email address'}),m=el('p',{className:'m',role:'status'}),b=el('button',{className:'b',textContent:"Tell me when it's out"});
+ return el('form',{className:'mail',noValidate:true,onsubmit:async e=>{e.preventDefault();if(!i.value||!i.checkValidity()){m.textContent='Enter an email address like you@example.com.';i.focus();return}
+  if(self.claude?.use){m.textContent='This is a preview, so your email was not saved.';return}b.disabled=true;m.textContent='Sending…';
+  try{const f=(new URLSearchParams(location.search).get('from')||'').replace(/[^\w-]/g,'').slice(0,30),j=await(await fetch(FORM,{method:'POST',body:new URLSearchParams({email:i.value.trim(),website:'',source:'quiz'+(f?'-'+f:'')})})).json();if(j.ok){i.value='';tally('email-quiz');m.textContent="You're on the list. We'll write when it's time."}else m.textContent=j.error==='email'?"That email address doesn't look right. Check it and try again.":"We couldn't save that just now. Please try again later."}catch(x){m.textContent="That didn't go through. Check your connection and try again."}finally{b.disabled=false}}},
+ el('h3',{textContent:'Seven was the warm-up.'}),P('','The app is 13 decks of questions for the two of you. On iPhone, February 2027. We use your email only for news about the app.'),i,b,m)}
+
+// ---- Score picture for a Story ----
+async function story(d,s,m){m.textContent='Making your picture…';try{await document.fonts.ready;const im=new Image;im.src='hug.webp';await im.decode();const c=el('canvas',{width:1080,height:1920}),x=c.getContext('2d'),g=x.createLinearGradient(0,0,0,1920);g.addColorStop(0,'#f9ab97');g.addColorStop(.4,'#f9ab97');g.addColorStop(.86,'#f8b5a3');g.addColorStop(1,'#f8b5a3');x.fillStyle=g;x.fillRect(0,0,1080,1920);
+  const t=el('canvas',{width:1080,height:1080}),y=t.getContext('2d');y.drawImage(im,0,0,1080,1080);y.globalCompositeOperation='destination-in';const h=y.createLinearGradient(0,0,0,1080);h.addColorStop(0,'transparent');h.addColorStop(.1,'#000');h.addColorStop(.92,'#000');h.addColorStop(1,'transparent');y.fillStyle=h;y.fillRect(0,0,1080,1080);x.drawImage(t,0,600);
+  x.textAlign='center';x.fillStyle='#5b2338';x.font='82px "DM Serif Display",Georgia,serif';x.fillText('How well do I know '+d.n+'?',540,330,980);x.font='210px "DM Serif Display",Georgia,serif';x.fillText(s+' of 7',540,550);x.font='600 42px Figtree,system-ui,sans-serif';x.fillText('Make yours: iwanttoknowyou.com/quiz',540,1745);
+  const b=await new Promise(r=>c.toBlob(r,'image/png')),n='how-well-do-you-know-me.png';
+  if(self.claude?.use){m.textContent='Saving pictures works on the live website, not in this preview.';return}
+  const f=new File([b],n,{type:'image/png'});if(matchMedia('(pointer:coarse)').matches&&navigator.canShare?.({files:[f]}))try{await navigator.share({files:[f]});m.textContent='';return}catch(e){if(e.name==='AbortError'){m.textContent='';return}}
+  const a=el('a',{href:URL.createObjectURL(b),download:n});a.click();setTimeout(()=>URL.revokeObjectURL(a.href),9000);m.textContent='Saved to your downloads.'}catch(e){m.textContent="We couldn't make the picture just now."}}
+
+function route(){const h=location.hash.slice(1),s=/^start-([0-9a-d])-([0-3])$/.exec(h);if(s)return begin(parseInt(s[1],16),+s[2]);const d=h&&open(h);if(d)return d.g?back(d):greet(d);home();if(h.length>8)st.prepend(P('mid','That quiz link looks cut off. Ask them to send it again, or make your own.'))}
+route();addEventListener('hashchange',route);
+}
+</script></body></html>

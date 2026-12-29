@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>I Want to Know You: Question App for Couples</title>
+<meta name="claude:search" content="Website for I Want to Know You, a couples question app for iPhone. A visitor moves a candle through the dark to uncover questions, starts a seven-question quiz their partner has to guess, draws cards from 13 decks, slides a before-and-after rating that changes two candle flames, sends one question to a partner as a link or Story image, and sees how the app works and what it costs. Dark aubergine and plum night scenes that turn to a cream dawn. Also: landing page, couples question game, conversation cards.">
+<meta name="description" content="A question app for couples who want to really talk. Draw a card, answer out loud and go one level deeper. One phone, two people. iPhone, February 2027.">
+<link rel="canonical" href="https://iwanttoknowyou.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://iwanttoknowyou.com/">
+<meta property="og:site_name" content="I Want to Know You">
+<meta property="og:title" content="I Want to Know You">
+<meta property="og:description" content="You only think you know them. Draw a card and find out.">
+<meta property="og:image" content="https://iwanttoknowyou.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1c1218">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://iwanttoknowyou.com/#org", "name": "I Want to Know You", "url": "https://iwanttoknowyou.com/", "logo": "https://iwanttoknowyou.com/icon.png", "sameAs": ["https://www.linkedin.com/company/i-want-to-know-you"]}, {"@type": "WebSite", "name": "I Want to Know You", "url": "https://iwanttoknowyou.com/", "publisher": {"@id": "https://iwanttoknowyou.com/#org"}}, {"@type": "MobileApplication", "name": "I Want to Know You", "operatingSystem": "iOS", "applicationCategory": "LifestyleApplication", "description": "A question app for couples. Two people share one phone, draw a card, answer out loud and can go one level deeper on every card. Planned for the App Store in February 2027.", "url": "https://iwanttoknowyou.com/about/", "publisher": {"@id": "https://iwanttoknowyou.com/#org"}, "contentRating": "18+"}]}</script>
+<script src="/stats.js" defer></script><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" href="fonts/serif.woff" as="font" type="font/woff" crossorigin><link rel="preload" href="fonts/figtree.woff" as="font" type="font/woff" crossorigin>
+<style>@font-face{font-family:"DM Serif Display";src:url(fonts/serif.woff) format("woff");font-display:swap}@font-face{font-family:"DM Serif Display";font-style:italic;src:url(fonts/serif-i.woff) format("woff");font-display:swap}@font-face{font-family:Figtree;font-weight:300 900;src:url(fonts/figtree.woff) format("woff");font-display:swap}</style>
+<style>
+@view-transition{navigation:auto}
+/* One night, start to finish: evening aubergine, plum, midnight, then a cream dawn. Same palette in every theme. */
+:root{color-scheme:dark;--night:#1c1218;--plum:#5b2338;--gold:#f2b35e;--rose:#a8505a;--wine:#8c3553;--cream:#faf1ea;--ink:#3a1f2b;--text:#f3e7dc;--soft:#c4b1a8;--line:#3e2b36;--serif:"DM Serif Display",Georgia,"Times New Roman",serif;--sans:Figtree,system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--night);color:var(--text);font:17px/1.55 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(36px,5.4vw,64px)}
+button,input{font:inherit;color:inherit}button{cursor:pointer}a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+#ac.quiet{outline:0}
+.in{width:min(1180px,100% - 40px);margin-inline:auto}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 26px;border:0;border-radius:28px;background:var(--gold);color:#2a1820;font-weight:700;text-decoration:none;transition:transform .15s}
+.b:active{transform:scale(.97)}.b.g{background:transparent;color:var(--text);box-shadow:inset 0 0 0 1.5px rgba(243,231,220,.4)}
+.lead{color:var(--soft);font-size:19px;max-width:34em}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="mark" viewBox="60 60 392 392"><g transform="translate(205 272) rotate(-18)"><rect x="-112.5" y="-150" width="225" height="300" rx="34" fill="var(--back,#a8505a)"/></g><g transform="translate(292 250) rotate(9)"><rect x="-120" y="-160" width="240" height="320" rx="34" fill="var(--front,#f2b35e)"/><g transform="scale(1.25)"><path d="M-30 -48C-34 -96 36 -104 40 -56C43 -24 6 -18 0 14L-1 26" fill="none" stroke="var(--q,#1c1218)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 44C-12 50-13 64-2 70C9 75 16 66 12 54C10 47 5 43 0 44Z" fill="var(--q,#1c1218)"/></g></g></symbol>
+</defs></svg>
+
+<style>
+#nav{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s}
+#nav.s{background:rgba(28,18,24,.94)}
+#nav .in{display:flex;align-items:center;gap:26px;height:68px}
+.brand{display:flex;align-items:center;gap:8px;font-family:var(--serif);font-size:21px;text-decoration:none;margin-right:auto;white-space:nowrap}.brand svg{width:40px;height:40px;flex:none}.brand i{color:var(--gold)}
+#nav a.l{text-decoration:none;font-weight:600;font-size:16px;padding:10px 0}#nav a.l:hover{color:var(--gold)}
+#nav .b{min-height:44px;padding:6px 20px;font-size:16px;white-space:nowrap}
+#nav .sm{display:none}
+#nav a.l{white-space:nowrap}@media(max-width:1080px){#nav a.l{display:none}#nav .in{gap:10px}}
+@media(max-width:480px){.brand{font-size:17px}.brand svg{width:34px;height:34px}#nav .b{padding:6px 14px;font-size:15px}#nav .xs{display:none}#nav .sm{display:inline}}@media(max-width:430px){#nav .in{gap:8px}.brand{font-size:16px;gap:6px}.brand svg{width:28px;height:28px}#nav .b{padding:6px 12px;font-size:14px}}@media(max-width:374px){.brand span{display:none}.brand svg{width:36px;height:36px}}
+#mb,#mm{display:none}
+@media(max-width:1080px){#mb{display:grid;place-items:center;width:44px;height:44px;flex:none;padding:0;border:1.5px solid rgba(243,231,220,.35);border-radius:50%;background:none;color:inherit;cursor:pointer}#mb .x,#mb[aria-expanded=true] .o{display:none}#mb[aria-expanded=true] .x{display:inline}
+#mm.on{display:block;position:absolute;top:68px;right:0;left:0;max-height:calc(100vh - 68px);max-height:calc(100dvh - 68px);overflow:auto;background:#1c1218;border-top:1px solid rgba(243,231,220,.14);padding:8px 24px 20px;box-shadow:0 24px 40px rgba(0,0,0,.45)}
+#mm a{display:block;padding:14px 0;font-weight:600;font-size:18px;color:#f3e7dc;text-decoration:none;border-bottom:1px solid rgba(243,231,220,.1)}#mm a:last-child{border:0}#mm a:hover{color:var(--gold)}}
+</style>
+<header id="nav"><div class="in">
+<a class="brand" href="#top" aria-label="I want to know you, home"><svg aria-hidden="true"><use href="#mark"/></svg><span>I want to know <i>you</i></span></a>
+<a class="l" href="/quiz/">Take the quiz</a><a class="l" href="#play">Draw a card</a><a class="l" href="#how">How it works</a><a class="l" href="#price">Price</a><a class="l" href="/questions/">Free questions</a>
+<a class="b" href="#join"><span class="xs">Get early access</span><span class="sm">Early access</span></a>
+<button id="mb" aria-expanded="false" aria-controls="mm" aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="o" d="M4 7h16M4 12h16M4 17h16"/><path class="x" d="M6 6l12 12M18 6L6 18"/></svg></button>
+</div><nav id="mm" aria-label="Menu"><a href="/quiz/">Take the quiz</a><a href="#play">Draw a card</a><a href="#give">Suggest a question</a><a href="#how">How it works</a><a href="#price">Price</a><a href="/questions/">Free questions</a><a href="/blog/">Blog</a><a href="/about/">About</a></nav></header>
+
+<main id="top">
+<style>
+#hero{position:relative;min-height:max(660px,100svh);overflow:hidden;touch-action:pan-y;--x:72%;--y:52%;--r:330px;background:#150d12}
+#glow{position:absolute;left:0;top:0;width:1500px;height:1500px;margin:-750px;border-radius:50%;background:radial-gradient(circle,rgba(242,179,94,.34),rgba(168,80,90,.2) 22%,rgba(91,35,56,.16) 42%,transparent 68%);pointer-events:none;will-change:transform}
+#room{position:absolute;inset:0;width:100%;height:100%;display:block}#hero.flat #room,#hero.flat #hint{display:none}#hero:not(.flat) #glow{opacity:.34;mix-blend-mode:screen}
+#hero .copy{transition:opacity .4s}#hero.held .copy,#hero.held #hint{opacity:0;visibility:hidden}#hero .b.g{background:rgba(28,18,24,.72)}#hint{padding:7px 14px;border-radius:18px;background:rgba(28,18,24,.62)}#hero:not(.flat)::after{content:"";position:absolute;inset:0 0 auto;height:110px;background:linear-gradient(rgba(21,13,18,.85),transparent);pointer-events:none}#hero.held .copy a{pointer-events:none}
+#hp{position:absolute;z-index:2;left:71%;bottom:5%;transform:translateX(-50%);display:flex;flex-wrap:wrap;justify-content:center;gap:10px;width:min(560px,94%)}#hp .b{pointer-events:auto}
+.candle{position:absolute;left:0;top:0;width:0;height:0;pointer-events:none;will-change:transform}
+.candle canvas{position:absolute;width:200px;height:260px;left:-100px;top:-218px}
+.wax{position:absolute;left:-29px;top:26px;width:58px;height:190px;border-radius:14px 14px 0 0/9px 9px 0 0;background:linear-gradient(180deg,#ffe3ae,#eeb877 12%,#c17a5c 40%,#6d3145 72%,transparent);}
+.wax::before{content:"";position:absolute;inset:0 0 auto;height:15px;border-radius:50%;background:radial-gradient(ellipse,#fff3d2,#f7cf8c 70%)}
+.wax::after{content:"";position:absolute;left:27px;top:-9px;width:4px;height:17px;border-radius:2px;background:#3a1f2b}
+#hero .copy{position:relative;display:flex;flex-direction:column;justify-content:center;min-height:inherit;padding:96px 0 72px;pointer-events:none}
+#hero .box{width:min(610px,56%);display:flex;flex-direction:column;gap:24px;align-items:flex-start}
+#hero h1{font-size:clamp(44px,6.2vw,84px);line-height:1}
+#hero a{pointer-events:auto}.row{display:flex;flex-wrap:wrap;gap:12px}
+#hint{position:absolute;right:max(20px,calc(50% - 590px));bottom:24px;color:var(--soft);font-size:16px;pointer-events:none}
+@media(max-width:760px){#hero{--r:215px;min-height:max(800px,100svh)}#hero .copy{justify-content:flex-start;padding-top:92px}#hero .box{width:100%;gap:18px}#hero h1{font-size:clamp(39px,11vw,56px)}#hero .lead{font-size:17px}#hint{left:50%;right:auto;transform:translateX(-50%);white-space:nowrap;text-align:center;bottom:16px}.candle.h{--cs:.74}#hp{left:50%;bottom:4%}}
+</style>
+<section id="hero" aria-label="Introduction">
+<canvas id="room" aria-hidden="true"></canvas><div id="glow"></div>
+<div class="candle h" id="hc"><div class="wax"></div><canvas id="hf"></canvas></div>
+<div class="in copy"><div class="box" id="hbox">
+<h1>There's always more to know about the one you love.</h1>
+<p class="lead" style="color:#e3d2c7">A question app for couples. Draw a card, answer it out loud, and go deeper when it's worth it. On iPhone, February 2027.</p>
+<div class="row"><a class="b" href="/quiz/">See how well they know you</a><a class="b g" href="#play">Draw a card</a></div>
+</div></div>
+<p id="hint">Move the light. Tap a card to pick it up.</p><div id="hp" hidden><p class="vh" id="hs" role="status"></p><button class="b" id="h1b">Send this to the one you love</button><button class="b g" id="h2b">Go deeper</button><button class="b g" id="h3b">Put it back</button></div>
+</section>
+
+<style>
+#test,#play{overflow-x:clip}
+#test{padding:clamp(56px,7vw,96px) 0 clamp(80px,10vw,140px);background:linear-gradient(#150d12,var(--night) 140px)}
+#test .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,500px);gap:clamp(32px,6vw,90px);align-items:center}
+#test .t{display:grid;gap:22px}#test .s{font-size:16px;color:var(--soft)}
+#test .w{position:relative;z-index:0;padding-top:170px}
+#test .w::before{content:"";position:absolute;z-index:-1;left:78%;top:120px;width:1100px;height:1100px;margin:-550px;border-radius:50%;background:radial-gradient(circle,rgba(242,179,94,.34),rgba(168,80,90,.17) 24%,transparent 60%);pointer-events:none}
+#test .candle{left:78%;top:118px;z-index:0}
+#test .qc{position:relative;z-index:1;border-radius:30px;padding:30px 28px 28px;display:grid;gap:22px;transform:rotate(-1.5deg);background:radial-gradient(circle at 78% -12%,rgba(255,190,110,.62),rgba(224,120,80,.22) 34%,transparent 62%),#6f2743;box-shadow:inset 0 1.5px 0 rgba(255,220,170,.5),0 40px 70px -26px #000}
+#test .bh{position:absolute;inset:170px 0 0;border-radius:30px;background:#3d1a2b;transform:rotate(3.5deg);box-shadow:0 30px 60px -24px #000}
+#test .fq{font-family:var(--serif);font-size:clamp(31px,3.6vw,42px);line-height:1.1;text-wrap:balance}
+#test .o{display:grid;gap:10px}#test .o a{display:flex;align-items:center;min-height:56px;padding:10px 20px;border-radius:18px;background:rgba(28,12,20,.62);box-shadow:inset 0 0 0 1.5px rgba(243,231,220,.3);font-weight:600;text-decoration:none;transition:background .2s,color .2s}
+#test .o a:hover,#test .o a:active{background:var(--gold);color:#2a1820}
+@media(max-width:900px){#test .in{grid-template-columns:minmax(0,1fr);gap:0;width:min(560px,100% - 40px)}#test .w{margin-top:26px}#test .qc{padding:26px 20px 20px}}
+</style>
+<section id="test"><div class="in">
+<div class="t"><h2>They only think they know you.</h2><p class="lead">Answer seven quick questions about yourself and send the link. They guess what you said, and you both see the score.</p><p class="s">Free, and no sign-up.</p></div>
+<div class="w"><div class="candle"><div class="wax"></div><canvas id="tf"></canvas></div><div class="bh"></div>
+<div class="qc"><p class="fq">After a bad day, what helps you most?</p>
+<div class="o"><a href="/quiz/#start-0-0">A long hug</a><a href="/quiz/#start-0-1">Space and quiet</a><a href="/quiz/#start-0-2">Talking it all out</a><a href="/quiz/#start-0-3">Food, then a show</a></div></div></div></div></section>
+
+<style>
+#play{padding:clamp(72px,9vw,120px) 0 clamp(80px,10vw,140px);background:var(--plum);position:relative}
+#play .top{display:grid;gap:16px;justify-items:center;text-align:center;margin-bottom:30px}#play .lead{color:#e3cfc8}
+#chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:920px;margin:0 auto 36px;padding:0;border:0}
+#chips button{min-height:44px;padding:6px 16px;border-radius:22px;border:1.5px solid rgba(243,231,220,.35);background:none;font-weight:600;font-size:16px;white-space:nowrap}
+#chips button[aria-pressed=true]{background:var(--text);color:var(--night);border-color:var(--text)}
+@media(max-width:700px){#chips{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;margin-inline:-20px;padding:4px 20px;-webkit-mask-image:linear-gradient(90deg,#000 86%,transparent);mask-image:linear-gradient(90deg,#000 86%,transparent)}#chips::-webkit-scrollbar{display:none}#chips button{flex:none}}
+#table{position:relative;width:min(440px,100%);height:520px;margin:auto;perspective:1400px}
+.bk{position:absolute;inset:0;border-radius:30px;background:var(--dk,#33335e);filter:brightness(.72);transition:transform .5s,background .4s}.bk.a{transform:rotate(-6deg) translate(-12px,6px)}.bk.c{transform:rotate(5deg) translate(12px,4px);filter:brightness(.86)}
+#card{position:absolute;inset:0;transform-style:preserve-3d;touch-action:pan-y;cursor:grab}
+#card.deal{transition:transform .75s cubic-bezier(.2,.8,.2,1)}
+.face{position:absolute;inset:0;border-radius:30px;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}
+.face.f{background:var(--dk,#33335e);padding:28px;display:flex;flex-direction:column;gap:16px;box-shadow:0 30px 60px -24px rgba(20,8,14,.7);transition:background .3s}
+.face.r{transform:rotateY(180deg);background:var(--night);display:grid;place-items:center;box-shadow:inset 0 0 0 10px var(--night),inset 0 0 0 11.5px rgba(242,179,94,.55)}.face.r svg{width:150px;height:150px}
+.dn{font-weight:600;opacity:.85;font-size:16px}
+#q{font-family:var(--serif);font-size:clamp(28px,7.4vw,37px);line-height:1.14;transition:font-size .35s}
+#card.dp #q{font-size:22px;opacity:.8}#dq{font-family:var(--serif);font-size:clamp(26px,6.6vw,32px);line-height:1.16;color:#ffe0ae;padding-top:16px;border-top:1.5px solid rgba(242,179,94,.5)}
+#card.dp #dq{animation:rise .5s both}@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+.f .acts{margin-top:auto;display:grid;gap:10px}
+#under{display:grid;justify-items:center;gap:12px;margin-top:44px}#cnt{font-size:16px;color:var(--soft)}
+#fin{width:min(560px,100%);margin:0 auto;padding:clamp(30px,6vw,52px) clamp(22px,5vw,48px);border-radius:34px;display:grid;gap:18px;text-align:center;background:radial-gradient(circle at 50% -20%,rgba(255,190,110,.5),rgba(224,120,80,.16) 40%,transparent 68%),#1c1218;box-shadow:0 40px 70px -30px #000}#fin:focus{outline:0}#fin h3{font-size:clamp(40px,7vw,56px)}
+#ff{display:grid;gap:10px;margin-top:6px}#ff input{min-height:58px;padding:0 22px;border:0;border-radius:29px;background:var(--cream);color:#3a1f2b;font:inherit;width:100%}#ff .b{min-height:58px;width:100%}#fm:empty{display:none}#fin .s{font-size:16px;color:var(--soft)}#fin a{text-underline-offset:4px}
+#play [hidden]{display:none!important}
+</style>
+<section id="play"><div class="in">
+<div class="top"><h2>Draw one. Ask it out loud.</h2><p class="lead">Five real cards a night, free. Swipe for another, or go deeper on one that's worth staying in.</p></div>
+<div id="chips" role="group" aria-label="Choose a deck"></div>
+<div id="table"><div class="bk a"></div><div class="bk c"></div>
+<div id="card"><div class="face f"><span class="dn" id="dn"></span><p id="q" aria-live="polite"></p><p id="dq" aria-live="polite" hidden></p>
+<div class="acts"><button class="b" id="deeper">Go deeper</button><button class="b g" id="send">Send this to the one you love</button></div></div>
+<div class="face r" aria-hidden="true"><svg><use href="#mark"/></svg></div></div></div>
+<div id="under"><button class="b g" id="next">Next card</button><p id="cnt"></p></div>
+<div id="fin" hidden tabindex="-1"><h3>That's one night.</h3><p>Five cards, out loud, just the two of you. The app has every deck, a before and after for each night, and a photo strip to keep. Planned for iPhone in February 2027.</p>
+<form id="ff" novalidate><label class="vh" for="fe">Email address</label><input id="fe" type="email" autocomplete="email" placeholder="you@example.com" required><button class="b">Tell me when it's out</button></form><p id="fm" role="status"></p>
+<p class="s">Your next five cards are ready tomorrow. Tonight, you can still <a href="/quiz/">make them a quiz about you</a>.</p></div>
+<p id="fl" style="text-align:center;margin-top:22px"><a href="/questions/" style="display:inline-block;padding:10px 0;text-underline-offset:4px">See our free lists of questions for couples</a></p>
+</div></section>
+
+<style>
+#one{background:linear-gradient(var(--plum),var(--night) 82%);padding:clamp(56px,8vw,110px) 0 clamp(64px,8vw,110px);overflow-x:clip}
+#one .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(36px,6vw,90px);align-items:center}
+#one .t{display:grid;gap:22px}#one .lead{color:#e3cfc8}
+#res{background:#37272f;border-radius:28px;padding:28px 22px;min-height:264px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:4px}#res .cap{font-size:14px}#res .pc{font-size:clamp(76px,9vw,104px)}#res .pc.w{font-size:36px;line-height:1.1;text-wrap:balance}#res .mk{font-size:20px;margin-bottom:12px}#res p{max-width:22em}
+#one .smp{margin:0;color:#d9c7bd}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(14px,3vw,36px)}
+.nt{display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;gap:2px}.nt .hold{position:relative;width:200px;height:370px;max-width:100%}.nt .candle{left:50%;top:218px}.nt .wax{height:126px}
+.nt label{font-weight:600;font-size:18px;line-height:1.3;min-height:2.6em}.nt output{font-family:var(--serif);font-size:54px;line-height:1.1}.nt input{--tr:#7d5263;width:100%}.nt .ends{display:flex;justify-content:space-between;width:100%;font-size:15px;color:#d9c7bd}
+@media(max-width:860px){#one .in{grid-template-columns:minmax(0,1fr);gap:18px}#one .t{display:contents}#one .duo{order:1}#res{order:2;margin-top:14px}#one .smp{order:3}.nt .hold{height:345px}.nt .candle{top:210px}}
+</style>
+<section id="one"><div class="in">
+<div class="t"><h2>See what one night can do.</h2>
+<p class="lead">The app asks how known you feel before the first card, and again after the last one. Try it. Set the first candle for a normal evening, and the second for a really good talk.</p>
+<div id="res" role="status"><span class="cap" id="rl">Tonight you felt</span><b class="pc" id="rh"></b><b class="mk" id="rm">more known</b><p id="rp"></p></div>
+<p class="smp">This is the app's results card with your own example numbers, not a result from real couples.</p></div>
+<div class="duo">
+<div class="nt"><div class="hold"><div class="candle"><div class="wax"></div><canvas id="bf"></canvas></div></div><output id="bo" for="nb">5</output><label for="nb">Before the first card</label><input id="nb" type="range" min="1" max="10" step="1" value="5"><div class="ends" aria-hidden="true"><span>Distant</span><span>Known</span></div></div>
+<div class="nt"><div class="hold"><div class="candle"><div class="wax"></div><canvas id="af"></canvas></div></div><output id="ao2" for="na">8</output><label for="na">After the last one</label><input id="na" type="range" min="1" max="10" step="1" value="8"><div class="ends" aria-hidden="true"><span>Distant</span><span>Known</span></div></div>
+</div></div></section>
+
+<style>
+#how{background:var(--night);padding:clamp(72px,10vw,140px) 0 0}
+#how .hd{display:grid;gap:18px;max-width:760px}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.st{min-height:66vh;display:flex;flex-direction:column;justify-content:center;gap:16px;opacity:.38;transition:opacity .4s}.st.on{opacity:1}
+.st h3{font-size:clamp(32px,3.9vw,50px)}.st p{color:#d9c7bd;font-size:19px;max-width:27em}
+.ph-w{position:sticky;top:68px;height:calc(100vh - 68px);display:grid;place-items:center}
+.ph{--s:1;width:300px;height:620px;transform:scale(var(--s)) rotate(2deg);border-radius:50px;background:#0b0709;padding:9px;box-shadow:0 0 0 1.5px #5d4552,0 50px 110px -30px rgba(242,179,94,.3)}
+@media(max-height:760px){.ph{--s:.86}}
+.sc{position:relative;width:100%;height:100%;border-radius:42px;overflow:hidden;background:var(--night)}
+.sc::after{content:"";transition:opacity .3s;position:absolute;left:50%;top:10px;width:84px;height:24px;margin-left:-42px;border-radius:14px;background:#0b0709}
+.v{position:absolute;inset:0;padding:48px 16px 20px;display:flex;flex-direction:column;gap:12px;opacity:0;transform:translateX(34px);transition:opacity .45s,transform .45s;pointer-events:none;font-size:14px;line-height:1.35}
+.v.on{opacity:1;transform:none}.v .cd{flex:1;border-radius:24px;background:#33335e;padding:20px 18px;display:flex;flex-direction:column;gap:12px}
+.v .bt{border-radius:24px;background:var(--gold);color:#2a1820;font-weight:700;text-align:center;padding:13px;font-size:15px}.v .bt.l{background:var(--text)}
+.sf{font-family:var(--serif)}.pn{background:#2a1d25;border:1px solid var(--line);border-radius:20px;padding:16px}
+
+.strip{position:relative;align-self:center;width:182px;transform:rotate(-2deg);container-type:inline-size;box-shadow:0 14px 34px rgba(0,0,0,.45);border-radius:9px}.strip img{display:block;width:100%;height:auto;border-radius:9px}.strip span{position:absolute;left:27cqw;top:215.5cqw;font-size:7.2cqw;line-height:1;color:#3a1f2b;white-space:nowrap}.strip i{color:#5b2338}
+.rc{display:flex;flex-direction:column;align-items:center;text-align:center;background:#37272f;border-radius:20px;padding:18px 14px;gap:3px}.cap{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#cdbcb6}.pc{font-family:var(--serif);font-weight:400;font-size:62px;line-height:1;color:#e3c296}.mk{font-size:15px;margin-bottom:10px}.so{color:#c4b1a8;font-size:12px}
+.shot{padding:0;transform:none;container-type:inline-size}.shot img{display:block;width:100%;height:auto}.shot b,.shot span{position:absolute;left:0;right:0;text-align:center;font-size:3.85cqw;line-height:1.2;color:#f3e7dc;white-space:nowrap}.shot b{font-weight:600}.sc:has(.shot.on)::after{opacity:0}
+.smp{font-size:14px;color:var(--soft);margin-top:-12px}
+@media(max-width:860px){.story{grid-template-columns:1fr;gap:0}.ph-w{order:-1;top:60px;height:52vh;background:var(--night);z-index:2;box-shadow:0 14px 18px var(--night)}.ph{--s:min(.78,calc(48vh / 640px));--s:.62;transform:scale(var(--s));margin:-130px}.st{min-height:36vh;justify-content:flex-start;padding-top:34px}.st p{font-size:17px}}
+</style>
+<section id="how"><div class="in">
+<div class="hd"><h2>One phone, two of you, and a night worth keeping.</h2></div>
+<div class="story">
+<div>
+<article class="st on"><h3>Take turns drawing a card.</h3><p>Put the phone between you. The cards run from playful to deep, and each one says who answers first. You talk to each other, not to a screen.</p></article>
+<article class="st"><h3>Go deeper when it's worth staying.</h3><p>Every card has a second question waiting behind it. That's often where the new stories are.</p></article>
+<article class="st"><h3>Notice how close you feel.</h3><p>Rate how known you feel before and after. It takes one tap each, and it shows you what a good conversation can do.</p></article>
+<article class="st"><h3>Keep the night.</h3><p>End with a photo strip of the two of you. Add a line you want to remember, share it if you like, and find it waiting next time.</p></article>
+</div>
+<div class="ph-w"><div class="ph" role="img" aria-label="The app: a question card, its deeper question, the results of a sample night, and a photo strip"><div class="sc" id="sc">
+<div class="v shot on"><img src="card.webp" width="860" height="1868" loading="lazy" alt="The app showing a question card: How do you think kindness and honesty fit together?"></div>
+<div class="v shot"><img src="deeper.webp" width="860" height="1868" loading="lazy" alt="The same card after tapping Go deeper, with a second question"></div>
+<div class="v shot"><img src="results.webp" width="860" height="1868" loading="lazy" alt="The results screen: 18% more known"><b style="top:61.2cqw">You talked for 17 minutes</b><span style="top:87.35cqw">That's what 17 minutes of real talk can do.</span></div>
+<div class="v" style="gap:14px"><div class="strip"><img src="strip.webp" width="600" height="1473" loading="lazy" alt="A photo strip of a couple, saved at the end of the night"><span class="sf">I want to know <i>you</i></span></div><p class="sf" style="font-size:22px;line-height:1.15;text-align:center">Tonight, kept.</p><div class="bt" style="margin-top:auto">Share tonight's strip</div></div>
+</div></div></div>
+</div>
+<p class="smp" style="padding-bottom:40px">The photos are of the couple this app was made for. The names, Ben and Katie, and the times and scores are examples.</p>
+</div></section>
+
+<style>
+#far{background:linear-gradient(var(--night),#1d1b38 180px,#1d1b38);padding:clamp(64px,8vw,110px) 0 0;text-align:center}
+#far .hd{display:grid;gap:18px;justify-items:center}
+#fs{display:block;width:100%;height:clamp(250px,34vw,400px);margin-top:20px}
+#fr{display:grid;gap:12px;justify-items:center;padding:26px 0 60px}#ml{font-family:var(--serif);font-size:32px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:min(460px,100%);height:44px;background:none;margin:0}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:var(--tr,#56528a)}input[type=range]::-moz-range-track{height:6px;border-radius:3px;background:var(--tr,#56528a)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;border-radius:50%;background:var(--gold);margin-top:-14px;border:0;box-shadow:0 0 0 9px rgba(242,179,94,.2)}input[type=range]::-moz-range-thumb{width:34px;height:34px;border-radius:50%;background:var(--gold);border:0;box-shadow:0 0 0 9px rgba(242,179,94,.2)}
+#dawn{height:clamp(140px,18vw,240px);background:linear-gradient(#1d1b38,#5b2338 32%,#a8505a 58%,#f2b35e 82%,var(--cream))}
+</style>
+<section id="far"><div class="in">
+<div class="hd"><h2>The miles don't get the last word.</h2><p class="lead">Our founder made this for his own long-distance relationship, to keep the conversations deep while they were apart. It works on a couch, and it works on a call: one of you holds the cards, and both of you answer.</p></div>
+<svg id="fs" aria-hidden="true"></svg>
+<div id="fr"><output id="ml" for="mi">1,200 miles apart</output><label class="vh" for="mi">Miles apart</label><input id="mi" type="range" min="0" max="3000" step="50" value="1200"></div>
+</div><div id="dawn"></div></section>
+
+<style>
+#price{background:var(--cream);color:var(--ink);padding:clamp(40px,6vw,80px) 0 clamp(72px,10vw,130px)}
+#price .g2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(40px,7vw,100px);align-items:start}
+#price .lead{color:#6b4a56}#price .o{display:grid;gap:20px}
+.pr{background:var(--plum);color:var(--text);border-radius:28px;padding:28px;display:grid;gap:4px}.pr div{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.pr .n{font-family:var(--serif);font-size:58px;line-height:1.1}.pr hr{border:0;border-top:1px solid rgba(243,231,220,.25);margin:14px 0;width:100%}
+details{border-top:1.5px solid #dcc5b9}details:last-child{border-bottom:1.5px solid #dcc5b9}summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;font-family:var(--serif);font-size:24px;line-height:1.2;position:relative}summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:6px;top:27px;width:11px;height:11px;border:solid var(--plum);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);transition:transform .2s}details[open] summary::after{transform:rotate(225deg);top:32px}
+details p{padding:0 40px 22px 0;color:#553642}#price :focus-visible{outline-color:var(--plum)}
+@media(max-width:860px){#price .g2{grid-template-columns:1fr}}
+</style>
+<section id="price"><div class="in g2">
+<div class="o"><h2>Your first cards are free.</h2><p class="lead">Every deck is open from the start. Play about ten cards, then keep going if it's good for you both.</p>
+<div class="pr"><div><span class="n">$39.99</span><span>a year for the two of you</span></div><span style="color:#e3cfc8">About $3.33 a month.</span><hr><div><span class="n" style="font-size:36px">$6.99</span><span>a month, if you'd rather</span></div></div></div>
+<div>
+<details open><summary>Do we both need the app?</summary><p>No. It's made for one phone between two people. If you're apart, one of you runs the cards while you're on a call. One price covers you both.</p></details>
+<details><summary>When can we get it?</summary><p>It's planned for the App Store in February 2027, on iPhone first. Leave your email below and we'll tell you the day it's out.</p></details>
+<details><summary>What if one of us isn't a talker?</summary><p>That's who we had in mind. You never have to think up what to ask, you can skip any card, and playful decks are a fine place to stay all night.</p></details>
+<details><summary>We've been together for years. Is it still for us?</summary><p>Yes. People keep changing, and the answers do too. Couples who have run out of new things to talk about are a big part of why it exists.</p></details>
+<details><summary>Who can see what we say?</summary><p>Your names, notes, photos and answers stay on your phone. We never see them. The app sends us anonymous usage numbers, such as how many cards you played and how your ratings changed. There are no ads. The <a href="privacy/index.html">Privacy Policy</a> has the details.</p></details>
+<details><summary>Is it therapy?</summary><p>No. It's for conversation and connection. It isn't counseling, and it isn't medical or mental health advice.</p></details>
+<details><summary>Who is it for?</summary><p>Couples of every kind, 18 and over.</p></details>
+</div></div></section>
+
+<style>
+#give{background:var(--plum);padding:clamp(48px,6vw,80px) 0 clamp(72px,9vw,120px);overflow-x:clip}
+#give .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:clamp(32px,6vw,96px);align-items:start;justify-content:space-between}
+#give .t{display:grid;gap:18px;padding-top:clamp(0px,5vw,72px)}#give .lead,#give .fine{color:#e3cfc8}#give .fine{font-size:16px;max-width:36em}
+#gf{display:grid;gap:18px}
+#gc{position:relative;background:#33335e;border-radius:30px;padding:26px 26px 22px;display:grid;gap:12px;box-shadow:0 30px 60px -24px rgba(20,8,14,.7);transform:rotate(-1.5deg);transition:transform .3s}#gc:focus-within{transform:none}
+#gc label{font-weight:600;font-size:16px;opacity:.9}
+#gc textarea{display:block;width:100%;margin-top:8px;padding:0;border:0;outline:0;background:none;resize:none;color:var(--text);font-family:var(--serif);font-size:30px;line-height:1.18;opacity:1;overflow:auto}
+#gc #gd{font-size:22px;color:#ffe0ae}#gc textarea::placeholder{color:rgba(243,231,220,.62)}#gc #gd::placeholder{color:rgba(255,224,174,.68)}
+#gc .d{border-top:1.5px solid rgba(242,179,94,.5);padding-top:14px}
+#gc:focus-within{outline:2px solid var(--gold);outline-offset:4px}
+#gs{font-size:16px;min-height:1.5em;overflow-wrap:anywhere;color:#e6dcef}
+#gf .ck{position:relative;display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.45;color:#eadbd4;cursor:pointer}#gf .ck input{width:22px;height:22px;flex:none;margin:1px 0 0;accent-color:var(--gold)}
+#gn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}#gn[hidden]{display:none}#gn label{font-weight:600;font-size:16px}#gf .em{font-weight:600;font-size:16px}#gf .em span{display:block;margin-top:8px;font-weight:400;line-height:1.45;color:#e3cfc8}
+#gn input,#gf .em input{display:block;width:100%;min-height:50px;margin-top:6px;border-radius:16px;border:1.5px solid rgba(243,231,220,.4);background:var(--night);color:var(--text);padding:0 16px;font-size:17px}
+#gm{color:#ffe0ae;min-height:1.5em}#gm:empty{display:none}
+#gy{display:grid;gap:16px;justify-items:start}#gy[hidden],#gf[hidden]{display:none}#gy h3{font-size:34px;outline:0}
+@media(max-width:860px){#give .in{grid-template-columns:minmax(0,1fr);gap:28px}#gc{transform:none}#give .t{padding-top:0}}
+</style>
+<section id="give"><div class="in">
+<div class="t"><h2>What question should every couple ask?</h2><p class="lead">Write yours on the card. We read every one, and the best become cards in the app for other couples to draw.</p><p class="fine">You can have your first name and town on the card, or keep it anonymous.</p></div>
+<div><form id="gf" novalidate>
+<div id="gc"><label for="gq">Your question<textarea id="gq" name="question" rows="4" maxlength="160" placeholder="What do you wish I asked you more often?" required></textarea></label>
+<label class="d" for="gd">Go deeper (optional)<textarea id="gd" name="deeper" rows="2" maxlength="160" placeholder="What would you say?"></textarea></label><p id="gs" aria-live="off"></p></div>
+<label class="ck"><input type="checkbox" id="gk"><span>Put my name on it if you use it</span></label>
+<div id="gn" hidden><label>First name<input id="g1" maxlength="24" autocomplete="given-name"></label><label>Town or city<input id="g2" maxlength="40" autocomplete="address-level2"></label></div>
+<label class="em" for="g3">Your email<input id="g3" name="email" type="email" maxlength="120" autocomplete="email" placeholder="you@example.com" aria-describedby="g4" required><span id="g4">We'll tell you if your question becomes a card, and send you news about the app. Unsubscribe any time. Your email is never shown.</span></label>
+<label class="ck"><input type="checkbox" id="ga" required><span>I'm 18 or older, I wrote this myself, and I agree to the <a href="/terms/">Terms of Use</a>, so you can use it in the app and to promote it.</span></label>
+<input id="gw" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px">
+<button class="b">Send my question</button><p id="gm" role="status"></p></form>
+<div id="gy" hidden><h3 tabindex="-1" id="gt">Thank you. We've got it.</h3><p class="lead">We'll read it soon. If it becomes a card, we'll email you, and couples you've never met will be asking each other your question.</p><button class="b g" id="gr">Write another</button></div></div>
+</div></section>
+
+<style>
+#join{background:linear-gradient(#5b2338,#1c1218);padding:clamp(80px,10vw,130px) 0 60px;text-align:center;overflow:hidden}
+#join .in{display:grid;gap:22px;justify-items:center;position:relative}
+#jc{position:relative;width:200px;height:390px;margin-bottom:0}#jc .candle{left:100px;top:210px}#jg{position:absolute;left:50%;top:170px;width:900px;height:900px;margin:-450px;border-radius:50%;background:radial-gradient(circle,rgba(242,179,94,.42),rgba(242,179,94,.1) 34%,transparent 62%);opacity:.35;transition:opacity .4s;pointer-events:none}
+#join form{display:flex;gap:10px;width:min(520px,100%);position:relative}#join input{flex:1;min-height:56px;border-radius:28px;border:1.5px solid rgba(243,231,220,.5);background:#2a1820;padding:0 22px;font-size:17px;width:100%}#join input::placeholder{color:#b79fa3}
+#jm{min-height:1.6em;color:#ffe0ae}
+footer{background:#1c1218;padding:30px 0 40px;color:var(--soft);font-size:15px}footer .in{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center}footer>.in>a:not(.brand){padding:10px 0;text-underline-offset:4px}footer button{background:none;border:0;padding:10px 0;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:520px){#join form{flex-direction:column}}
+</style>
+<section id="join"><div class="in">
+<div id="jg"></div><div id="jc"><div class="candle"><div class="wax"></div><canvas id="jf"></canvas></div></div>
+<h2 style="position:relative">What will you know by morning?</h2><p class="lead" style="color:#e3cfc8;position:relative">Leave your email and be first in when the doors open.</p>
+<form id="form" novalidate><label class="vh" for="em">Email address</label><input id="em" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><input id="ws" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;flex:none"><button class="b" style="min-height:56px">Get early access</button></form>
+<p id="jm" role="status"></p>
+</div></section>
+</main>
+<footer><div class="in"><a class="brand" href="#top" style="color:var(--text)"><svg aria-hidden="true"><use href="#mark"/></svg><span>I want to know <i>you</i></span></a><span>For couples 18 and over. Not therapy or medical advice.</span><a href="/questions/">Questions for couples</a><a href="/blog/">Blog</a><a href="/about/">About</a><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Use</a><button id="pv">Website privacy</button><span>© 2026 I Want to Know You</span></div></footer>
+
+<style>
+dialog{border:0;padding:0;color:var(--text);max-width:none;max-height:none}
+dialog::backdrop{background:rgba(16,9,13,.82)}
+.dlg{width:min(480px,100% - 32px);max-height:calc(100dvh - 32px);overflow:auto;margin:auto;border-radius:28px;background:#2a1820}.dlg>div{padding:28px;display:grid;gap:16px}.dlg h3{font-size:32px;padding-right:44px}
+.x{position:absolute;right:16px;top:16px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(243,231,220,.12);font-size:24px;line-height:1;z-index:3}
+.dlg .pq{font-family:var(--serif);font-size:23px;line-height:1.2;padding:20px;border-radius:20px;background:var(--dk,#33335e)}
+.dlg label{font-weight:600}.dlg input{display:block;width:100%;min-height:50px;margin-top:6px;border-radius:16px;border:1.5px solid rgba(243,231,220,.4);background:var(--night);padding:0 16px;font-size:17px;font-weight:400}
+#sm{color:#ffe0ae;min-height:1.5em;overflow-wrap:anywhere}
+#ask{width:100%;height:100dvh;margin:0;background:#150d12;overflow:auto}
+#ask .aw{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;padding:70px 20px 30px;text-align:center;background:radial-gradient(circle at 50% 46%,rgba(242,179,94,.3),rgba(168,80,90,.16) 34%,transparent 66%)}
+#ask h2{font-size:clamp(38px,8vw,68px)}
+#ac{position:relative;width:min(340px,86vw);height:430px;perspective:1300px;padding:0;border:0;background:none;text-align:left}
+#ac .i{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateY(180deg) rotate(3deg);transition:transform .9s cubic-bezier(.2,.8,.2,1)}#ac.o .i{transform:none}#ac .face.f{gap:14px}#ac .sf{font-size:30px;line-height:1.15}#ac.dp .sf:first-of-type{font-size:20px;opacity:.8}
+</style>
+<dialog class="dlg" id="sd" aria-labelledby="sdh"><div><button class="x" data-close aria-label="Close">×</button><h3 id="sdh">Ask the one you love</h3><p class="pq" id="sq"></p>
+<label for="nm">Your first name (optional)<input id="nm" maxlength="16" autocomplete="given-name"></label><p id="sp" style="color:var(--soft)"></p>
+<button class="b" id="sg">Send it</button><button class="b g" id="ss">Save as a Story image</button><button class="b g" id="se">See what they'll see</button><p id="sm" role="status"></p></div></dialog>
+<dialog class="dlg" id="pd" aria-labelledby="pdh"><div><button class="x" data-close aria-label="Close">×</button><h3 id="pdh">Privacy on this site</h3><p>This site sets no cookies and has no ad trackers. We count visits with GoatCounter, which tells us how many people come, which pages and buttons they use, and which site sent them. It doesn't identify you. Your browser remembers which cards you've drawn, so you get new ones each night. That note stays on your device.</p><p>If you send a question, your first name travels inside the link itself. We don't receive it, but anyone who has the link can read it. The quiz works the same way: your name, your answers and their guesses are inside the link, and we don't save them.</p><p>If you give us your email for early access, we save it in a private Google Sheet with the date and the site you came from. We use it only to tell you about the launch, and we'll delete it if you ask. If you suggest a question, we save it in the same Google Sheet with your email, and your first name and town if you add them. We add your email to our mailing list, so we can tell you if we use your question and send you news about the app. You can unsubscribe any time. If we use it and you asked for credit, your first name and town appear with the card. Your email is never shown. This covers the website only. The app has its own <a href="privacy/index.html">Privacy Policy</a>.</p></div></dialog>
+<dialog id="ask" aria-labelledby="ah"><button class="x" data-close aria-label="Close">×</button><div class="aw"><h2 id="ah"></h2>
+<button id="ac" aria-label="Turn the card over"><span class="i"><span class="face f"><span class="dn" id="ad"></span><span class="sf" id="aq"></span><span class="sf" id="a2" style="color:#ffe0ae;border-top:1.5px solid rgba(242,179,94,.5);padding-top:14px" hidden></span></span><span class="face r"><svg aria-hidden="true"><use href="#mark"/></svg></span></span></button>
+<p id="at" style="color:#e3d2c7;max-width:26em" aria-live="polite">They picked one question for you. Turn it over.</p>
+<div class="row" id="ab" style="justify-content:center" hidden><button class="b" id="ao">Ask one back</button><button class="b g" id="ag">Go deeper</button></div><p id="aj" hidden><a href="#join" style="text-underline-offset:4px;display:inline-block;padding:10px 0">Get early access to the app</a></p></div></dialog>
+
+<script type="application/json" id="cards">[
+["light-0", "What's a small, silly thing that instantly puts you in a good mood?", "Who taught you to enjoy little things like that, or did you figure it out on your own?"],
+["light-3", "What's the most \"you\" thing you own?", "What's the story behind it that I might not know yet?", 0],
+["light-4", "If a song played every time you walked into a room, what would it be?", "How do you want people to feel when you walk in, and do you think they do?"],
+["light-5", "What's a hill you'd happily die on that nobody else cares about?", "Where else in life do you hold firm, and where do you let go when maybe you shouldn't?", 0],
+["light-7", "What's your most irrational pet peeve?", "Is there something underneath it that's more real than it looks?", 0],
+["light-8", "What meal could you eat every week for the rest of your life?", "Which person or memory is tied up with that food?", 0],
+["light-9", "What were you weirdly good at as a kid?", "Where does that kid still show up in you today?", 0],
+["light-10", "If we opened a tiny business together, what would it be and who'd be the boss?", "What strength of mine would you want beside you if things got hard?"],
+["light-11", "What's the best compliment a stranger has ever given you?", "Why did it land so hard? Did it name something you hoped was true?", 0],
+["romance-0", "What was your honest first impression of me?", "What did you discover later that surprised you most?"],
+["romance-2", "What's a small thing I do that makes you feel loved?", "Is there a way of being loved you wish you got more of?", 0],
+["romance-3", "Which moment of ours would you relive exactly as it was?", "What made that moment feel so right? What was different about us then?", 0],
+["romance-4", "What's something about me you admire but haven't told me?", "Why haven't you said it until now?"],
+["romance-8", "What's a date you've always wanted to go on but never suggested?", "What held you back from asking?", 0],
+["romance-10", "If you wrote me a love letter tonight, what would the first line be?", "What would the rest say that's hard to say face to face?", 0],
+["romance-11", "What's your favorite ordinary moment with me?", "Why do the ordinary moments matter so much to you?"],
+["romance-14", "What's your favorite photo of us, and why?", "What do you remember feeling right before or after it was taken?", 0],
+["romance-18", "What do you love about the way I love you?", "What do you think I could learn about loving you even better?", 0],
+["deep-0", "When do you feel most like yourself?", "What gets in the way of feeling that more often, and could I help clear it?"],
+["deep-7", "What's a fear about the future you haven't said out loud?", "What would help you carry it a little more lightly?", 0],
+["deep-11", "What makes you feel safe?", "When did you first feel truly safe with me?"],
+["deep-15", "What part of yourself are you still getting to know?", "What makes it hard to look at directly?"],
+["us-0", "What's one thing I did recently that you appreciated?", "Did you tell me at the time? What makes saying it easy or hard?", 0],
+["us-2", "When have you felt most connected to me lately?", "What made it possible, and how do we get more of it?"],
+["us-4", "How are we doing at making time for just us?", "What would a \"protected\" night each week look like for you?", 0],
+["us-7", "What do we do really well as a team?", "Where could we be a better team?"],
+["us-10", "Is there something you've wanted to ask me but haven't?", "What made it feel hard to ask?"],
+["roots-4", "What's your earliest happy memory?", "Who was there, and what made you feel safe?"],
+["roots-5", "How did your family show love?", "How does that shape the way you show love to me?"],
+["roots-21", "What's a story your family always tells about you?", "Does it feel true to who you are, or who they needed you to be?"],
+["future-0", "What's something you want us to do before we're old?", "What's one small step we could take toward it this year?", 0],
+["future-1", "Describe an ordinary Tuesday for us ten years from now.", "Which part of that picture matters most to you, and why?"],
+["future-4", "What tradition do you want us to start?", "What do you want it to mean to us in twenty years?"],
+["future-11", "What adventure should we have in the coming year?", "What would you want us to bring home from it, besides photos?"],
+["whatif-1", "If you could have dinner with anyone, living or dead, who would it be?", "What's the one question you'd most want them to answer?"],
+["whatif-4", "If you could relive one day of your life, which would it be?", "Would you change anything, or just soak it in?"],
+["whatif-19", "If we started a band, what would we be called, and what would we play?", "Who would be the lead singer, honestly?"],
+["values-4", "What's something you'll never compromise on?", "Where did that conviction come from?"],
+["values-5", "What does a good apology sound like to you?", "Who taught you how to apologize, or not?"],
+["values-13", "How do you feel about asking for help?", "What makes it hard?"],
+["little-0", "What was the best part of your day today?", "Why did that part stand out?", 0],
+["little-1", "What's a small thing that made you smile this week?", "Do you notice those moments more or less than you used to?"],
+["little-19", "What's a little thing I do that makes your day easier?", "What's one more thing I could do?"],
+["little-21", "What's a moment from today you'd like to remember?", "What made it worth keeping?", 0],
+["little-24", "What made you laugh today?", "Do you think you laugh enough these days?"],
+["flirty-7", "What little touch from me makes you melt?", "How can I tell when you're wanting it?"],
+["flirty-8", "If tonight were a movie scene, what would happen next?", "Who makes the first move in your version, and why?"],
+["flirty-18", "What's a look I give you that you love?", "What do you think I'm thinking when I give it?"],
+["faith-1", "When do you feel closest to God, or to whatever you'd call something bigger than you?", "How could we make more room for that in our week?"],
+["faith-2", "What's a prayer, verse or saying that has carried you through a hard time?", "What was happening when you first needed it?"],
+["faith-14", "When have you seen grace in our relationship?", "How did it change things between us?"],
+["apart-1", "When do you miss me the most during the day?", "What do you do in that moment?", 0],
+["apart-3", "What's the first thing you want to do when we're together again?", "And the second thing?", 0],
+["apart-4", "How do you picture the day we finally close the distance?", "What would that first ordinary morning look like?"],
+["apart-7", "What's a habit of mine you miss when we're apart?", "Is there a way I could do it over a call?"],
+["apart-16", "If we could teleport to each other for one hour tonight, what would we do?", "What would you want to say face to face?"]
+]</script>
+<script>
+{
+// ---- Settings for launch day ----
+const SITE='https://iwanttoknowyou.com/';
+const FORM_ENDPOINT='https://script.google.com/macros/s/AKfycbwdXziiINj4u97c3xHyhPHgam4NPsiulzuqCB_Bh2kTY--6PT2zOxuL7HcyeK6ATrHQ/exec'; // saves to the "early access sign-ups" Google Sheet
+// ---------------------------------
+const $=i=>document.getElementById(i),LIVE=location.hostname.endsWith('iwanttoknowyou.com'),CALM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const DECKS={mix:['Mix it up','#33335e'],light:['Light & playful','#a03f4b'],romance:['Romantic','#8c2f50'],deep:['Deep','#33335e'],us:['Check-in','#5b3a6b'],roots:['Roots & memories','#6e4426'],future:['Dreams & future','#24566a'],whatif:['What if','#8a4124'],values:['Values','#28514a'],little:['Little things','#7d3560'],flirty:['Flirty','#96265c'],faith:['Faith & meaning','#5f4a1c'],apart:['Long distance','#2b4f72']};
+const CARDS=JSON.parse($('cards').textContent).map(([id,q,d,p])=>({id,q,d,pub:p!==0,deck:id.split('-')[0]})),BY=Object.fromEntries(CARDS.map(c=>[c.id,c]));
+const shuffle=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+
+// ---- Flame: a small WebGL shader, with a plain CSS glow where WebGL is missing ----
+function flame(cv){
+ const o={lean:0,size:1},g=cv.getContext('webgl',{alpha:true,premultipliedAlpha:true});
+ if(!g){cv.style.background='radial-gradient(ellipse 13% 27% at 50% 58%,#fff6d8,#f2b35e 55%,transparent)';return o}
+ const d=Math.min(devicePixelRatio||1,2);cv.width=200*d;cv.height=260*d;g.viewport(0,0,cv.width,cv.height);
+ const sh=(t,s)=>{const x=g.createShader(t);g.shaderSource(x,s);g.compileShader(x);return x},p=g.createProgram();
+ g.attachShader(p,sh(g.VERTEX_SHADER,'attribute vec2 a;varying vec2 v;void main(){v=a*.5+.5;gl_Position=vec4(a,0.,1.);}'));
+ g.attachShader(p,sh(g.FRAGMENT_SHADER,`precision highp float;varying vec2 v;uniform float t,l,s;
+ float h(vec2 p){return fract(sin(dot(p,vec2(41.3,289.1)))*4375.85);}
+ float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+ void main(){float y=(v.y-.09)/(.74*s);float x=(v.x-.5)/(.55+.45*s);
+ float k=smoothstep(.05,1.,y);x-=l*y*y*.5;x+=(n(vec2(1.7,y*2.2-t*1.7))-.5)*.2*k+(n(vec2(9.,y*5.-t*3.))-.5)*.05*k;
+ y+=(n(vec2(t*2.3,3.))-.5)*.1*y;float yc=clamp(y,0.,1.);
+ float w=.31*pow(yc,.42)*pow(1.-yc,.78);float q=w>.001?abs(x)/w:9.;
+ float a=(1.-smoothstep(.62,1.08,q))*step(0.,y)*step(y,1.);
+ float c=(1.-smoothstep(0.,.8,q))*(1.-smoothstep(.45,.95,y));
+ vec3 col=mix(vec3(.93,.42,.16),vec3(1.,.74,.32),1.-smoothstep(.3,1.,q));col=mix(col,vec3(1.,.96,.82),c);
+ float b=(1.-smoothstep(0.,.2,y));col=mix(col,vec3(.30,.32,.72),b*.75);a*=mix(1.,.6,b);
+ float r=length(vec2(x*1.25,(y-.4)*.62));float gl=exp(-r*r*17.)*.34;
+ vec2 e=min(v,1.-v);gl*=smoothstep(0.,.18,min(e.x,e.y));
+ gl_FragColor=vec4(col*a+vec3(1.,.62,.27)*gl*(1.-a),a+gl*.5*(1.-a));}`));
+ g.linkProgram(p);g.useProgram(p);g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);
+ const A=g.getAttribLocation(p,'a');g.enableVertexAttribArray(A);g.vertexAttribPointer(A,2,g.FLOAT,false,0,0);
+ const [T,L,S]=['t','l','s'].map(u=>g.getUniformLocation(p,u));let on=false,id=0;
+ const draw=ms=>{g.uniform1f(T,(ms/1000)%600);g.uniform1f(L,o.lean);g.uniform1f(S,o.size);g.drawArrays(g.TRIANGLES,0,3)};
+ const loop=ms=>{draw(ms);o.tick?.(ms);id=on?requestAnimationFrame(loop):0};
+ o.draw=()=>draw(2400);draw(2400);
+ if(!CALM)new IntersectionObserver(e=>{on=e[e.length-1].isIntersecting;if(on&&!id)id=requestAnimationFrame(loop)}).observe(cv);
+ return o}
+
+// ---- Hero: a dark room. One flame lights real 3D cards, and they throw real shadows ----
+const hero=$('hero'),hf=flame($('hf')),room=$('room');
+let W=0,H=0,P={x:0,y:0},G={x:0,y:0},last=-1e9;
+const home=()=>W>760?{x:W*.74,y:H*.5}:{x:W*.5,y:H-205};
+const put=()=>{$('hc').style.transform=`translate(${P.x}px,${P.y+30}px) scale(var(--cs,1))`;$('glow').style.transform=`translate(${P.x}px,${P.y}px)`};
+const scene=(()=>{
+ const g=room.getContext('webgl2',{alpha:false,antialias:false,powerPreference:'high-performance'});if(!g)return null;
+ const M=14,SM=innerWidth<=760,CO=SM?3:4,RO=CO,CW=SM?1024:768,CH=CW*1.25,AT=[CW*CO,CH*RO],Z=CW/512;
+ const VS=`#version 300 es
+ in vec2 a;uniform mat4 V;uniform vec3 c,u,r;uniform vec2 h;out vec3 w;out vec2 p;void main(){p=a*h;w=c+u*p.x+r*p.y;gl_Position=V*vec4(w,1.);}`;
+ const FS=`#version 300 es
+ precision highp float;in vec3 w;in vec2 p;out vec4 o;
+ uniform vec3 c,u,r,L,E,col;uniform vec2 h;uniform vec4 uv;uniform float k,fl,on,t;uniform int me,N;uniform vec3 C[${M}],U[${M}],R[${M}];uniform vec2 S[${M}];uniform float O[${M}];uniform sampler2D T;
+ float rr(vec2 q,vec2 b,float d){q=abs(q)-b+d;return length(max(q,0.))+min(max(q.x,q.y),0.)-d;}
+ float hs(vec2 q){return fract(sin(dot(q,vec2(41.3,289.1)))*4375.85);}
+ float ns(vec2 q){vec2 i=floor(q),f=fract(q);f=f*f*(3.-2.*f);return mix(mix(hs(i),hs(i+vec2(1,0)),f.x),mix(hs(i+vec2(0,1)),hs(i+vec2(1,1)),f.x),f.y);}
+ float shade(){float s=1.;vec3 d=w-L;for(int i=0;i<N;i++){if(i==me)continue;vec3 n=cross(U[i],R[i]);float dn=dot(d,n);if(abs(dn)<1e-4)continue;float x=dot(C[i]-L,n)/dn;if(x<=.02||x>=.985)continue;vec3 q=L+d*x-C[i];
+  float soft=.03+.42*(1.-x)/max(x,.2)*.45;float e=rr(vec2(dot(q,U[i]),dot(q,R[i])),S[i],.1);s*=1.-O[i]*.88*(1.-smoothstep(-soft,soft,e));}return s;}
+ void main(){vec3 n=normalize(cross(u,r));vec3 v=normalize(E-w);if(dot(n,v)<0.)n=-n;bool front=dot(cross(u,r),v)>0.;float al=1.;vec3 b;float gl=0.;
+ if(k<.5){float m=ns(w.xy*1.7)*.5+ns(w.xy*5.)*.3+ns(w.xy*23.)*.2;b=vec3(.29,.13,.19)*(.72+.5*m);n=normalize(n+vec3(ns(w.xy*9.)-.5,ns(w.xy*9.+7.)-.5,0.)*.16);}
+ else{float e=rr(p,h,.13),f=fwidth(e);al=(1.-smoothstep(-f,f,e))*on;if(al<.01)discard;
+  if(front){b=col;vec2 q=vec2(p.x,-p.y)/h*.5+.5;float x=texture(T,uv.xy+q*uv.zw,-.6).r;b=mix(b,vec3(1.14,1.08,1.),x);}
+  else{b=vec3(.13,.075,.1);float ln=abs(rr(p,h-.09,.09));b=mix(b,vec3(.95,.7,.37),(1.-smoothstep(.006,.016,ln))*.8);}
+  float gr=ns(p*150.)*.022-.011;b+=gr;b+=smoothstep(-.03,0.,e)*.10;gl=.42;}
+ vec3 d=L-w;float D=length(d);d/=D;float a=fl/(1.+.10*D+.115*D*D);float di=max(dot(n,d),0.);di=di*.82+.18*max(dot(n,d)*.5+.5,0.);
+ float s=shade();vec3 hv=normalize(d+v);float sp=pow(max(dot(n,hv),0.),46.)*gl;
+ vec3 lc=mix(vec3(1.,.50,.22),vec3(1.,.80,.52),clamp(a*.55,0.,1.));
+ vec3 q=b*lc*di*a*s*3.1+lc*sp*a*s*.8+b*vec3(.055,.045,.075);
+ q=q/(1.+q*.30);q=pow(max(q,0.),vec3(.90));q+=(hs(gl_FragCoord.xy+t)-.5)*.012;o=vec4(q*al,al);}`;
+ const sh=(y,s)=>{const x=g.createShader(y);g.shaderSource(x,s);g.compileShader(x);return x},pr=g.createProgram();
+ g.attachShader(pr,sh(g.VERTEX_SHADER,VS));g.attachShader(pr,sh(g.FRAGMENT_SHADER,FS));g.linkProgram(pr);if(!g.getProgramParameter(pr,g.LINK_STATUS)){console.error(g.getProgramInfoLog(pr),pr);return null}
+ g.useProgram(pr);const u=new Proxy({},{get:(o,n)=>o[n]??=g.getUniformLocation(pr,n)});
+ g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),g.STATIC_DRAW);const A=g.getAttribLocation(pr,'a');g.enableVertexAttribArray(A);g.vertexAttribPointer(A,2,g.FLOAT,false,0,0);
+ g.enable(g.BLEND);g.blendFunc(g.ONE,g.ONE_MINUS_SRC_ALPHA);
+ // the words, drawn once into one picture
+ const hex=s=>[1,3,5].map(i=>(parseInt(s.slice(i,i+2),16)/255)**1.22*1.22);
+ const pickCards=()=>{const o=[],seen={};for(const c of shuffle(CARDS.filter(c=>c.pub&&c.q.length<74)))if((seen[c.deck]=(seen[c.deck]||0)+1)<3&&o.length<M)o.push(c);return o};
+ const tex=g.createTexture(),atlas=cs=>{const v=document.createElement('canvas');v.width=AT[0];v.height=AT[1];const x=v.getContext('2d');x.fillStyle='#000';x.fillRect(0,0,v.width,v.height);x.fillStyle='#fff';
+  cs.forEach((c,i)=>{x.setTransform(Z,0,0,Z,i%CO*CW,(i/CO|0)*CH);const X=0,Y=0;x.font='600 25px Figtree,system-ui,sans-serif';x.globalAlpha=.8;x.fillText(DECKS[c.deck][0],X+46,Y+78);x.globalAlpha=1;
+   let s=62,l;do{s-=3;x.font=s+'px "DM Serif Display",Georgia,serif';l=[''];for(const k of c.q.split(' ')){const j=l.length-1,n=l[j]?l[j]+' '+k:k;if(x.measureText(n).width>420)l.push(k);else l[j]=n}}while(l.length*s*1.13>470);l.forEach((q,j)=>x.fillText(q,X+46,Y+150+j*s*1.13))});
+  g.bindTexture(g.TEXTURE_2D,tex);g.pixelStorei(g.UNPACK_ALIGNMENT,1);g.texImage2D(g.TEXTURE_2D,0,g.R8,g.RED,g.UNSIGNED_BYTE,v);g.generateMipmap(g.TEXTURE_2D);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MIN_FILTER,g.LINEAR_MIPMAP_LINEAR);const f=g.getExtension('EXT_texture_filter_anisotropic');if(f)g.texParameterf(g.TEXTURE_2D,f.TEXTURE_MAX_ANISOTROPY_EXT,8)};
+ const F=2.3,EZ=9,WALL=-2.1;let cards=[],hx=1,sel=null,born=0,cam=[0,0,EZ],dirty=true;
+ const unit=()=>EZ/F; // half the height of the view at z=0
+ // where things sit, in shares of the visible width and height at each depth
+ const BIG=[[.10,.62,-.9],[.34,.70,-.2],[.62,.66,-1.1],[.90,.60,-.35],[.22,-.02,-1.2],[.50,.08,-.55],[.80,-.06,-1.0],[1.0,.04,-.1],[.30,-.66,-.4],[.58,-.60,-1.15],[.84,-.70,-.3],[-.12,-.86,-1.4],[-.55,.90,-1.5],[-.72,-.92,-1.3]];
+ const TALL=[[-.60,-.36,-1.0],[.64,-.24,-.5],[-.72,-.66,-.35],[.70,-.60,-.9],[-.58,-.98,-.8],[.60,-.98,-.35],[.04,-.52,-1.5]];
+ function deal(){const cs=pickCards(),pos=W>760?BIG:TALL,sc=W>760?1.18:.92;cs.length=Math.min(cs.length,pos.length);atlas(cs);
+  cards=cs.map((c,i)=>{const [x,y,z]=pos[i],s=unit()*(EZ-z)/EZ,e=W>760?1:.92;return{c,i,x:x*s*hx*.93,y:y*s*.9,z,s:sc*(.86+.2*Math.random()),rx:(Math.random()-.5)*.5,ry:(Math.random()-.5)*.75-x*.12,rz:(Math.random()-.5)*.36,f:Math.random()*6.3,k:0,col:hex(DECKS[c.deck][1]),d:i*.075+.15,e}});dirty=true}
+ function size(){const d=full()*q;room.width=Math.round(W*d);room.height=Math.round(H*d);hx=W/H;g.viewport(0,0,room.width,room.height)}
+ let q=1,slow=0,seen=0,pt=0;const full=()=>Math.min(devicePixelRatio||1,W>760?2:3);
+ const ease=x=>1-(1-Math.min(1,Math.max(0,x)))**4;
+ const world=(x,y,z)=>{const s=unit()*(EZ-z)/EZ;return[(x/W*2-1)*s*hx+cam[0]*(z/EZ),(1-y/H*2)*s+cam[1]*(z/EZ),z]};
+ function pose(o,s,sc){const a=CALM?1:ease((s-born-o.d)/1.5),w=CALM?0:1;let x=o.x,y=o.y+Math.sin(s*.55+o.f)*.055*w,z=o.z+(sc*2.4*(.5+(o.i*7%5)/5))*w,rx=o.rx+Math.sin(s*.43+o.f)*.05*w,ry=o.ry+Math.sin(s*.37+o.f*2)*.07*w+(1-a)*3.4,rz=o.rz+(1-a)*1.1,S=o.s;
+  x=x*a+(W>760?hx*unit()*.5:0)*(1-a);y=y*a-unit()*1.9*(1-a);z=z+2.2*(1-a)*Math.sin(a*3.14)+(1-a);
+  if(o.k>.001){const k=o.k*o.k*(3-2*o.k),T=W>760?[hx*unit()*.30,.22,2.6]:[0,.32,2.5];x+=(T[0]-x)*k;y+=(T[1]-y)*k;z+=(T[2]-z)*k;rx*=1-k;ry=ry*(1-k)+(1-k)*k*2;rz*=1-k;S+=((W>760?1.32:1.12)-S)*k}
+  const cy=Math.cos(ry),sy=Math.sin(ry),cx=Math.cos(rx),sx=Math.sin(rx),cz=Math.cos(rz),sz=Math.sin(rz);
+  const X=[cy,0,-sy],Y=[sy*sx,cx,cy*sx];o.p=[x,y,z];o.X=X.map((v,i)=>v*cz+Y[i]*sz);o.Y=X.map((v,i)=>-v*sz+Y[i]*cz);o.h=[S*.8,S];o.a=a>0?1:0}
+ function draw(ms){const s=ms/1000;if(!born)born=s;const sc=Math.min(1,Math.max(0,scrollY/H));
+  cards.forEach(o=>{const to=o===sel?1:0;o.k+=(to-o.k)*(CALM?1:.085);pose(o,s,sc)});
+  const mx=CALM?0:(P.x/W-.5),my=CALM?0:(P.y/H-.5);cam=[mx*.55,-my*.35,EZ];
+  // off-axis view, so the wall at z=0 stays put while depth slides
+  const n=.5,f=40,S=unit()*n/EZ,l=(-unit()*hx-cam[0])*n/EZ,r=(unit()*hx-cam[0])*n/EZ,b=(-unit()-cam[1])*n/EZ,t=(unit()-cam[1])*n/EZ;
+  const m=[2*n/(r-l),0,0,0,0,2*n/(t-b),0,0,(r+l)/(r-l),(t+b)/(t-b),-(f+n)/(f-n),-1,0,0,-2*f*n/(f-n),0];
+  const mv=[1,0,0,0,0,1,0,0,0,0,1,0,-cam[0],-cam[1],-cam[2],1],V=[];for(let c=0;c<4;c++)for(let R=0;R<4;R++){let v=0;for(let k=0;k<4;k++)v+=m[k*4+R]*mv[c*4+k];V[c*4+R]=v}
+  const hk=Math.max(0,...cards.map(o=>o.k)),L=world(P.x,P.y-28,1.05+3.1*hk);L[0]+=Math.sin(s*9.1)*.012;L[1]+=Math.sin(s*13.3)*.014;
+  const wake=CALM?1:ease((s-born)/2.2);
+  g.uniformMatrix4fv(u.V,false,V);g.uniform3fv(u.L,L);g.uniform3fv(u.E,cam);g.uniform1f(u.t,s%97);
+  g.uniform1f(u.fl,(.93+(CALM?0:.05*Math.sin(s*7.3)+.035*Math.sin(s*17.1+1.)+.02*Math.sin(s*31.)))*wake*(W>760?1.12:1.02)*(1+.5*hk));
+  g.uniform1i(u.N,cards.length);g.uniform3fv(u['C[0]'],cards.flatMap(o=>o.p));g.uniform3fv(u['U[0]'],cards.flatMap(o=>o.X));g.uniform3fv(u['R[0]'],cards.flatMap(o=>o.Y));g.uniform2fv(u['S[0]'],cards.flatMap(o=>o.h));g.uniform1fv(u['O[0]'],cards.map(o=>o.a));
+  g.uniform1f(u.k,0);g.uniform1i(u.me,-1);g.uniform3f(u.c,0,0,WALL);g.uniform3f(u.u,1,0,0);g.uniform3f(u.r,0,1,0);g.uniform2f(u.h,40,20);g.uniform1f(u.on,1);g.drawArrays(g.TRIANGLE_STRIP,0,4);
+  g.uniform1f(u.k,1);for(const o of [...cards].sort((a,b)=>a.p[2]-b.p[2])){if(!o.a)continue;const i=o.i;g.uniform1i(u.me,i);g.uniform3fv(u.c,o.p);g.uniform3fv(u.u,o.X);g.uniform3fv(u.r,o.Y);g.uniform2fv(u.h,o.h);g.uniform3fv(u.col,o.col);g.uniform4f(u.uv,i%CO/CO,(i/CO|0)/RO,1/CO,1/RO);g.drawArrays(g.TRIANGLE_STRIP,0,4)}
+  // slow phone? draw fewer pixels rather than drop frames
+  if(pt&&!CALM){const dt=ms-pt;if(dt<200){slow+=(dt-slow)*.05;if(++seen>90&&slow>42&&q>Math.min(1,1.6/full())){q=Math.max(Math.min(1,1.6/full()),q*.8);seen=0;slow=16;size()}}}pt=ms}
+ function hit(px,py){const f=world(px,py,0),d=[f[0]-cam[0],f[1]-cam[1],-EZ];let best=null,bz=-1e9;for(const o of cards){const n=[o.X[1]*o.Y[2]-o.X[2]*o.Y[1],o.X[2]*o.Y[0]-o.X[0]*o.Y[2],o.X[0]*o.Y[1]-o.X[1]*o.Y[0]],dn=d[0]*n[0]+d[1]*n[1]+d[2]*n[2];if(Math.abs(dn)<1e-5)continue;
+   const t=((o.p[0]-cam[0])*n[0]+(o.p[1]-cam[1])*n[1]+(o.p[2]-cam[2])*n[2])/dn,q=[0,1,2].map(i=>cam[i]+d[i]*t-o.p[i]),a=q[0]*o.X[0]+q[1]*o.X[1]+q[2]*o.X[2],b=q[0]*o.Y[0]+q[1]*o.Y[1]+q[2]*o.Y[2];if(Math.abs(a)<o.h[0]&&Math.abs(b)<o.h[1]&&o.p[2]>bz){bz=o.p[2];best=o}}return best}
+ room.addEventListener('webglcontextlost',e=>{e.preventDefault();hero.classList.add('flat');dead=true});let dead=false;
+ return{draw:ms=>{if(!dead)draw(ms)},size,deal,hit,get sel(){return sel},set sel(v){sel=v},still:()=>{draw(9e3)}}})();
+if(!scene)hero.classList.add('flat');
+function pickCard(o){if(!scene)return;if(o)tally('card-picked-up');scene.sel=o||null;hero.classList.toggle('held',!!o);$('hp').hidden=!o;if(o)$('hs').textContent=o.c.q;if(CALM)scene.still()}
+let lw=0;const lay=()=>{W=hero.clientWidth;H=hero.clientHeight;P=home();G=home();scene?.size();put()};
+const relay=()=>{if(innerWidth===lw)return;lw=innerWidth;pickCard(null);lay();scene?.deal();if(CALM)scene?.still()};
+relay();document.fonts?.load('40px "DM Serif Display"').then(()=>{scene?.deal();if(CALM)scene?.still()});addEventListener('resize',relay);
+const aim=e=>{const r=hero.getBoundingClientRect();G={x:e.clientX-r.left,y:Math.max(110,e.clientY-r.top)};last=performance.now();if(CALM){P=G;put();scene?.still()}else if(scene&&e.pointerType==='mouse')hero.style.cursor=!e.target.closest('a,button')&&scene.hit(G.x,e.clientY-r.top)?'pointer':''};
+hero.addEventListener('pointermove',aim);hero.addEventListener('pointerdown',aim);
+hero.addEventListener('click',e=>{if(!scene||e.target.closest('a,button'))return;const r=hero.getBoundingClientRect(),o=scene.hit(e.clientX-r.left,e.clientY-r.top);pickCard(scene.sel?null:o)});
+$('h1b').onclick=()=>send(scene.sel.c);$('h2b').onclick=()=>{const c=scene.sel.c;pickCard(null);if(full(c))return end();show(c);$('table').scrollIntoView({block:'center'});$('deeper').click()};$('h3b').onclick=()=>pickCard(null);
+hf.tick=ms=>{const idle=ms-last>3500,held=scene?.sel;if(held){G=W>760?{x:W*.93,y:H*.5}:{x:W*.88,y:H*.66}}else if(idle){const h=home(),s=ms/1000;G={x:h.x+Math.sin(s*.33)*W*(W>760?.15:.24),y:h.y+Math.sin(s*.47)*H*(W>760?.17:.05)}}
+ const k=held?.05:idle?.018:.13,dx=(G.x-P.x)*k;P.x+=dx;P.y+=(G.y-P.y)*k;hf.lean+=(Math.max(-1.1,Math.min(1.1,-dx*.075))-hf.lean)*.12;put();scene?.draw(ms)};
+addEventListener('scroll',()=>$('nav').classList.toggle('s',scrollY>40),{passive:true});
+
+const el=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
+
+// ---- The deck ----
+const card=$('card');let deck='mix',cur;
+for(const k in DECKS)$('chips').append(el('button',{textContent:DECKS[k][0],onclick(){if(k===deck&&k!=='mix')return;deck=k;chip();next();this.scrollIntoView({block:'nearest',inline:'center',behavior:CALM?'auto':'smooth'})}}));
+const chip=()=>[...$('chips').children].forEach((b,i)=>b.setAttribute('aria-pressed',Object.keys(DECKS)[i]===deck));chip();
+// Five cards a night, then rest. Kept only in this browser: today's cards, and the ones already seen.
+const NIGHT=5,POOL=CARDS.filter(c=>c.pub),today=new Date().toDateString();let ev={d:today,n:[],s:[]};
+try{const x=JSON.parse(localStorage.getItem('iwtky-night'));if(x&&Array.isArray(x.n)&&Array.isArray(x.s))ev=x.d===today?x:{d:today,n:[],s:x.s}}catch(e){}
+const keep=()=>{try{localStorage.setItem('iwtky-night',JSON.stringify(ev))}catch(e){}},full=c=>ev.n.length>=NIGHT&&!(c&&ev.n.includes(c.id));
+function end(quiet){const first=!ev.o;ev.o=1;keep();for(const i of ['chips','table','under','fl'])$(i).hidden=true;$('fin').hidden=false;if(first)tally('five-cards-done');if(!quiet){$('fin').focus({preventScroll:true});$('fin').scrollIntoView({block:'center',behavior:CALM?'auto':'smooth'})}}
+function show(c){if(full(c))return end();if(!ev.n.includes(c.id)){ev.n.push(c.id);if(!ev.s.includes(c.id))ev.s.push(c.id);keep()}$('cnt').textContent='Card '+(ev.n.indexOf(c.id)+1)+' of '+NIGHT+' tonight';cur=c;$('play').style.setProperty('--dk',DECKS[c.deck][1]);$('dn').textContent=DECKS[c.deck][0];$('q').textContent=c.q;$('dq').textContent=c.d;$('dq').hidden=true;card.classList.remove('dp');$('deeper').hidden=false}
+function next(dir=1){if(full())return end();
+ const left=a=>a.filter(c=>!ev.n.includes(c.id));let a=left(POOL.filter(c=>c.deck===deck));if(!a.length){a=left(POOL);if(deck!=='mix'){deck='mix';chip()}}
+ let f=a.filter(c=>!ev.s.includes(c.id));if(!f.length){f=a;ev.s=[...ev.n]}show(shuffle(f)[0]);card.classList.remove('deal');card.style.opacity=1;
+ if(CALM){card.style.transform='';return}
+ card.style.transform=`translate(${dir*30}px,-30px) rotateY(${dir*180}deg) rotate(${dir*6}deg)`;card.offsetWidth;card.classList.add('deal');card.style.transform=''}
+function toss(dir){if(CALM)return next();card.classList.add('deal');card.style.transform=`translate(${dir*130}%,40px) rotate(${dir*24}deg)`;card.style.opacity=0;setTimeout(()=>next(-dir),260)}
+if(ev.o)end(1);else show(BY[ev.n.at(-1)]||BY['deep-15']);
+$('next').onclick=()=>toss(1);
+$('deeper').onclick=()=>{card.classList.add('dp');$('dq').hidden=false;$('deeper').hidden=true;$('send').focus({preventScroll:true})};
+$('send').onclick=()=>send(cur);
+let sx=null,sd=0;card.addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;sx=e.clientX;sd=0;card.setPointerCapture(e.pointerId);card.classList.remove('deal')});
+card.addEventListener('pointermove',e=>{if(sx===null)return;sd=e.clientX-sx;card.style.transform=`translate(${sd}px,${Math.abs(sd)*.06}px) rotate(${sd*.05}deg)`});
+const drop=()=>{if(sx===null)return;sx=null;if(Math.abs(sd)>80)toss(Math.sign(sd));else{card.classList.add('deal');card.style.transform=''}};card.addEventListener('pointerup',drop);card.addEventListener('pointercancel',drop);
+
+// ---- Sending a question ----
+async function share(text,url){
+ if(navigator.share&&matchMedia('(pointer:coarse)').matches)try{await navigator.share({text,url});return 'shared'}catch(e){if(e.name==='AbortError')return 'closed'}
+ try{await navigator.clipboard.writeText(text+' '+url);return 'copied'}catch(e){return 'failed'}}
+let sc;const slug=()=>$('nm').value.normalize('NFD').replace(/[^a-z]/gi,'').slice(0,16),cap=s=>s.charAt(0).toUpperCase()+s.slice(1).toLowerCase(),who=n=>(n?cap(n):'Someone')+' wants to know you.';
+const code=()=>sc.id+(slug()?'-from-'+slug().toLowerCase():''),link=()=>SITE+'ask/#'+code();
+const pre=()=>$('sp').textContent=`They'll see “${who(slug())}” and a card to turn over. The question stays hidden until they do.`;
+function send(c){sc=c;$('sd').style.setProperty('--dk',DECKS[c.deck][1]);$('sq').textContent=c.q;$('sm').textContent='';pre();$('sd').showModal()}
+$('nm').oninput=pre;
+$('sg').onclick=async()=>{const r=await share('I want to know you.',link()),s=$('sm');if(r==='shared'||r==='copied')tally('question-sent');s.textContent=r==='copied'?'Copied. Paste it in a message to them.'+(LIVE?'':' The link will open once iwanttoknowyou.com is live.'):r==='failed'?'Copying is blocked here. The link: '+link():r==='shared'?'Sent. Now wait for the answer.':''};
+$('se').onclick=()=>{$('sd').close();ask(sc,slug())};
+document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
+document.querySelectorAll('.dlg').forEach(d=>d.addEventListener('click',e=>{if(e.target===d)d.close()}));
+$('pv').onclick=()=>$('pd').showModal();
+$('ss').onclick=async()=>{const s=$('sm');s.textContent='Making your image…';await document.fonts?.ready;const b=await story(sc);const name='i-want-to-know-you.png';
+ if(self.claude?.use){const d=await Promise.race([claude.use('downloads'),new Promise(r=>setTimeout(r,8000,null))]);if(!d){s.textContent="Saving images isn't available in this view.";return}try{await d.save({filename:name,data:b});s.textContent='Saved.'}catch(e){s.textContent='The image was not saved.'}return}
+ const f=new File([b],name,{type:'image/png'});if(matchMedia('(pointer:coarse)').matches&&navigator.canShare?.({files:[f]}))try{await navigator.share({files:[f]});s.textContent='';return}catch(e){if(e.name==='AbortError'){s.textContent='';return}}
+ const a=el('a',{href:URL.createObjectURL(b),download:name});a.click();setTimeout(()=>URL.revokeObjectURL(a.href),9000);s.textContent='Saved to your downloads.'};
+function story(c){const v=el('canvas',{width:1080,height:1920}),x=v.getContext('2d');let g=x.createLinearGradient(0,0,0,1920);g.addColorStop(0,'#1c1218');g.addColorStop(1,'#5b2338');x.fillStyle=g;x.fillRect(0,0,1080,1920);
+ g=x.createRadialGradient(540,900,60,540,900,900);g.addColorStop(0,'rgba(242,179,94,.42)');g.addColorStop(1,'rgba(242,179,94,0)');x.fillStyle=g;x.fillRect(0,0,1080,1920);
+ const F='"DM Serif Display",Georgia,serif',wrap=(t,w)=>{const o=[''];for(const k of t.split(' ')){const l=o.length-1,n=o[l]?o[l]+' '+k:k;if(x.measureText(n).width>w)o.push(k);else o[l]=n}return o};
+ const rr=(a,b,w,h,r,f)=>{x.beginPath();x.roundRect(a,b,w,h,r);x.fillStyle=f;x.fill()};
+ x.textAlign='center';x.fillStyle='#f3e7dc';x.font='92px '+F;x.fillText("Someone I love,",540,290);x.fillText('answer me this.',540,392);
+ x.save();x.translate(540,980);x.rotate(-.09);rr(-370,-440,740,880,64,'#a8505a');x.restore();x.save();x.translate(540,980);x.rotate(.03);rr(-370,-440,740,880,64,DECKS[c.deck][1]);
+ x.textAlign='left';x.fillStyle='rgba(243,231,220,.85)';x.font='600 36px Figtree,system-ui,sans-serif';x.fillText(DECKS[c.deck][0],-300,-340);x.fillStyle='#f3e7dc';x.font='74px '+F;wrap(c.q,600).forEach((l,i)=>x.fillText(l,-300,-230+i*88));x.restore();
+ x.textAlign='center';x.fillStyle='#f3e7dc';x.font='56px '+F;x.fillText('I want to know you',540,1680);x.fillStyle='#f2b35e';x.font='600 40px Figtree,system-ui,sans-serif';x.fillText('iwanttoknowyou.com',540,1750);
+ return new Promise(r=>v.toBlob(r,'image/png'))}
+
+// ---- Receiving a question: #ask-deep-2-from-ben ----
+const SOC=/[?&]from=/.test(location.search);let ac;function ask(c,n){ac=c;$('ah').textContent=n||!SOC?who(n):'A question for the two of you.';$('ao').textContent=n||!SOC?'Ask one back':'Send it to the one you love';$('aj').hidden=true;$('ask').style.setProperty('--dk',DECKS[c.deck][1]);$('ac').className='quiet';$('ad').textContent=DECKS[c.deck][0];$('aq').textContent='';$('a2').textContent='';$('a2').hidden=true;$('ab').hidden=true;$('ag').hidden=false;$('at').textContent=n||!SOC?'They picked one question for you. Turn it over.':'Turn it over, then ask it out loud.';$('ask').showModal();$('ac').focus()}
+addEventListener('keydown',()=>$('ac').classList.remove('quiet'),true);
+$('ac').onclick=()=>{if($('ac').classList.contains('o'))return;$('aq').textContent=ac.q;$('a2').textContent=ac.d;$('ac').classList.add('o');$('ac').ariaLabel=ac.q;$('at').textContent=SOC&&$('ao').textContent!=='Ask one back'?'Ask it tonight, and answer it too.':"Don't text the answer. Tell them tonight.";$('ab').hidden=false;$('aj').hidden=false};
+$('ag').onclick=()=>{$('ac').classList.add('dp');$('a2').hidden=false;$('ag').hidden=true;$('ac').ariaLabel=ac.q+' '+ac.d};
+$('aj').onclick=()=>$('ask').close();
+$('ao').onclick=()=>{$('ask').close();if($('ao').textContent!=='Ask one back')return send(ac);if(full())return send(shuffle(POOL.filter(c=>c!==ac))[0]);$('table').scrollIntoView({block:'center'});next()};
+const read=()=>{const m=/^#ask-([a-z]+-\d+)(?:-from-([a-z]{1,16}))?$/i.exec(location.hash);if(m&&BY[m[1].toLowerCase()]&&!$('ask').open)ask(BY[m[1].toLowerCase()],m[2])};read();addEventListener('hashchange',read);
+
+flame($('tf'));
+// ---- One night: two flames, before and after ----
+const bf=flame($('bf')),af=flame($('af'));
+function night(){const b=+$('nb').value,a=+$('na').value,d=a-b,k=n=>.3+.07*n;bf.size=k(b);af.size=k(a);if(CALM){bf.draw?.();af.draw?.()}$('bo').textContent=b;$('ao2').textContent=a;
+ const up=d>0;$('rl').hidden=$('rm').hidden=!up;$('rh').classList.toggle('w',!up);
+ $('rh').textContent=up?Math.round(d/b*100)+'%':d<0?'Tonight was a quieter one.':a===10?'You were already there.':'Right where you started.';
+ $('rp').textContent=`You started at ${b}. You're ending at ${a}. `+(up?`That's ${d} point${d===1?'':'s'} in one night.`:d<0?'Some questions take more than one night, and it helps to notice.':'You still spent the evening talking to each other.')}
+night();for(const i of['nb','na'])$(i).addEventListener('input',night);
+
+// ---- How it works ----
+const sts=[...document.querySelectorAll('.st')],vs=[...document.querySelectorAll('.v')];
+const stepIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const i=sts.indexOf(e.target);sts.forEach((s,j)=>s.classList.toggle('on',i===j));vs.forEach((s,j)=>s.classList.toggle('on',i===j))}}),{rootMargin:innerWidth>860?'-50% 0px -49% 0px':'-72% 0px -27% 0px'});sts.forEach(s=>stepIO.observe(s));
+const man=(x,y,r,c)=>`<g transform="translate(${x} ${y}) rotate(${r})" fill="${c}"><path d="M-46 92C-46 48-26 38-9 34V18H9V34C26 38 46 48 46 92Z"/><ellipse rx="19" ry="23"/><path d="M-21 0C-25-32 24-34 21-2C16-14 4-16-6-15C-14-14-18-8-21 0Z"/></g>`,
+woman=(x,y,r,c)=>`<g transform="translate(${x} ${y}) rotate(${r})" fill="${c}"><path d="M-40 92C-40 52-22 40-8 36V18H8V36C22 40 40 52 40 92Z"/><ellipse rx="17" ry="21"/><path d="M-19 40C-30 20-28-29 1-29C30-29 29 20 20 42C14 30 17 6 13-8C4-6-8-10-13-14C-17 6-13 28-19 40Z"/></g>`;
+
+// ---- Near or far ----
+function far(){const s=$('fs'),v=+$('mi').value,w=s.clientWidth<640?600:1100,m=w/2,d=94+(m-94-104)*v/3000,A=m-d,B=m+d,y=120;s.setAttribute('viewBox',`0 0 ${w} 400`);
+ const n=v?Math.round(3+v/170):0,x1=A+92,x2=B-92,sag=30+v/3000*70;let bul='';for(let i=1;i<=n;i++){const t=i/(n+1),x=x1+(x2-x1)*t,yy=y+4*sag*t*(1-t);bul+=`<circle cx="${x}" cy="${yy+9}" r="22" fill="url(#hl)"/><circle cx="${x}" cy="${yy+9}" r="5.500" fill="#ffd99a"/>`}
+ const stars=Array.from({length:44},(_,i)=>`<circle cx="${(i*173.300)%w}" cy="${(i*67.700)%210}" r="${i%5?1.100:2}" fill="#f3e7dc" opacity="${i%3?.4:.8}"/>`).join('');
+ const home=(x,p,f)=>`<g transform="translate(${x} 0)"><path d="M-94 400V96L${f} 52L94 96V400Z" fill="#3d2240"/><rect x="-62" y="122" width="124" height="158" rx="10" fill="#f2b35e"/><rect x="-62" y="122" width="124" height="158" rx="10" fill="url(#wn)"/><g clip-path="url(#wc)">${p}</g><path d="M0 122V280M-62 176H62" stroke="#3d2240" stroke-width="4" opacity=".55"/><rect x="-70" y="280" width="140" height="10" rx="3" fill="#5b3a6b"/><rect x="-60" y="322" width="44" height="50" rx="5" fill="#2c1931"/><rect x="16" y="322" width="44" height="50" rx="5" fill="#2c1931"/></g>`;
+ s.innerHTML=`<defs><radialGradient id="hl"><stop stop-color="#f2b35e" stop-opacity=".6"/><stop offset="1" stop-color="#f2b35e" stop-opacity="0"/></radialGradient><linearGradient id="wn" x2="0" y2="1"><stop stop-color="#ffe6b5" stop-opacity=".8"/><stop offset="1" stop-color="#a8505a" stop-opacity=".55"/></linearGradient><clipPath id="wc"><rect x="-62" y="122" width="124" height="158" rx="10"/></clipPath></defs>${stars}<path d="M0 372Q${w*.25} 318 ${w*.5} 356T${w} 340V400H0Z" fill="#2a2148"/>${n?`<path d="M${x1} ${y}Q${m} ${y+sag*2} ${x2} ${y}" fill="none" stroke="#8f86b8" stroke-width="2"/>`:''}${home(A,man(12,204,6,'#3a1f2b'),94)}${home(B,woman(-12,208,-6,'#3a1f2b'),-94)}${bul}`;
+ $('ml').textContent=v?v.toLocaleString('en-US')+' miles apart':'Same couch'}
+far();$('mi').oninput=far;new ResizeObserver(far).observe($('fs'));
+
+// ---- Early access: the flame grows as you type ----
+const jf=flame($('jf'));const feed=()=>{const k=Math.min(1,$('em').value.length/18);jf.size=.42+.58*k;$('jg').style.opacity=.35+.65*k;if(CALM)jf.draw?.()};feed();$('em').addEventListener('input',feed);
+const signup=(i,m,tag,ok)=>async e=>{e.preventDefault();
+ if(!i.checkValidity()||!i.value){m.textContent='Enter an email address like you@example.com.';i.focus();return}
+ if(self.claude?.use){m.textContent='This is a preview, so your email was not saved. Sign-ups work on the live website.';return}
+ const btn=e.target.querySelector('button');btn.disabled=true;m.textContent='Sending…';
+ try{let from='';try{from=new URLSearchParams(location.search).get('from')||(document.referrer?new URL(document.referrer).hostname.replace('www.','').replaceAll('.','-'):'')}catch(x){}
+  const r=await fetch(FORM_ENDPOINT,{method:'POST',body:new URLSearchParams({email:i.value.trim(),website:$('ws').value,source:[tag,from].filter(Boolean).join('-')||'direct'})}),j=await r.json();
+  if(j.ok){e.target.reset();ok();m.textContent="You're on the list. We'll write when it's time."}else m.textContent=j.error==='email'?'That email address doesn\'t look right. Check it and try again.':"We couldn't save that just now. Please try again later."}
+ catch(x){m.textContent="That didn't go through. Check your connection and try again."}finally{btn.disabled=false}};
+$('form').onsubmit=signup($('em'),$('jm'),'',()=>{feed();tally('email-home')});
+$('ff').onsubmit=signup($('fe'),$('fm'),'five-cards',()=>tally('email-five-cards'));
+
+// ---- Suggest a question ----
+const CARDS_ON=true;
+const sig=()=>{const n=$('g1').value.trim(),p=$('g2').value.trim();$('gs').textContent=$('gk').checked&&n?'Written by '+n+(p?', '+p:''):$('gk').checked?'Written by you':'Written by someone in love'};sig();
+$('gk').onchange=()=>{$('gn').hidden=!$('gk').checked;sig()};['g1','g2'].forEach(i=>$(i).addEventListener('input',sig));
+$('gf').onsubmit=async e=>{e.preventDefault();const m=$('gm'),q=$('gq'),k=$('gk').checked,no=(t,f)=>{m.textContent=t;f.focus()};
+ if(q.value.trim().length<8)return no('Write your question on the card first.',q);
+ if(k&&!$('g1').value.trim())return no('Add your first name, or untick the box to stay anonymous.',$('g1'));
+ if(!$('g3').value.trim()||!$('g3').checkValidity())return no('Enter an email address like you@example.com, so we can tell you if we use it.',$('g3'));
+ if(!$('ga').checked)return no('Please tick the last box so we can use your question.',$('ga'));
+ if(self.claude?.use||!CARDS_ON){m.textContent='This is a preview, so your question was not saved.';return}
+ const b=e.target.querySelector('button');b.disabled=true;m.textContent='Sending…';
+ try{const r=await fetch(FORM_ENDPOINT,{method:'POST',body:new URLSearchParams({type:'card',question:q.value.trim(),deeper:$('gd').value.trim(),credit:k?'yes':'no',name:k?$('g1').value.trim():'',place:k?$('g2').value.trim():'',email:$('g3').value.trim(),agreed:'yes',website:$('gw').value})}),j=await r.json();
+  if(j.ok&&j.type==='card'){tally('question-suggested');m.textContent='';e.target.reset();$('gn').hidden=true;sig();$('gf').hidden=true;$('gy').hidden=false;$('gt').focus()}else m.textContent="We couldn't save that just now. Your question is still here, so please try again later."}
+ catch(x){m.textContent="That didn't go through. Your question is still here. Check your connection and try again."}finally{b.disabled=false}};
+$('gr').onclick=()=>{$('gy').hidden=true;$('gf').hidden=false;$('gq').focus()};
+
+const mt=o=>{$('mm').classList.toggle('on',o);$('mb').setAttribute('aria-expanded',o)};$('mb').onclick=()=>mt($('mb').getAttribute('aria-expanded')!=='true');$('mm').onclick=e=>{if(e.target.closest('a'))mt(false)};document.addEventListener('click',e=>{if(!e.target.closest('#nav'))mt(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('mm').classList.contains('on')){mt(false);$('mb').focus()}});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
